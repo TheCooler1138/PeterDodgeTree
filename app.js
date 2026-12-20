@@ -166,7 +166,7 @@ async function initTree() {
     document.getElementById("ghRepo").value = gh.repo;
     updateStatus(`Scanning GitHub (${gh.owner}/${gh.repo}/people) ...`);
     try {
-      const apiUrl = `https://github.com{gh.owner}/${gh.repo}/contents/people`;
+      const apiUrl = `https://github.com{gh.owner}/PeterDodgeTree/contents/people`;
       const resp = await fetch(apiUrl);
       if (resp.ok) {
         const items = await resp.json();
