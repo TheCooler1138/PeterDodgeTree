@@ -86,11 +86,16 @@
     header {
       background: var(--surface);
       border-bottom: 1px solid var(--border);
-      padding: 14px 20px;
+      padding: 12px 20px;
       position: sticky;
       top: 0;
       z-index: 40;
       box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      transition: padding 0.2s ease;
+    }
+
+    header.collapsed {
+      padding: 8px 20px;
     }
 
     .header-top {
@@ -108,6 +113,11 @@
       font-size: 1.25rem;
       font-weight: 700;
       color: var(--text);
+      transition: font-size 0.15s ease;
+    }
+
+    header.collapsed .title-group h1 {
+      font-size: 1.05rem;
     }
 
     .title-group p {
@@ -116,13 +126,25 @@
       color: var(--text-subtle);
     }
 
+    header.collapsed .title-group p {
+      display: none;
+    }
+
+    .header-collapsible {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    header.collapsed .header-collapsible {
+      display: none;
+    }
+
     .toolbar {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 8px;
-      max-width: 1280px;
-      margin: 12px auto 0;
+      margin-top: 12px;
     }
 
     button, .file-btn {
@@ -138,6 +160,11 @@
       align-items: center;
       gap: 6px;
       transition: background 0.15s, border-color 0.15s, transform 0.1s;
+    }
+
+    header.collapsed .header-top button {
+      padding: 5px 10px;
+      font-size: 0.8rem;
     }
 
     button:hover, .file-btn:hover {
@@ -205,8 +232,7 @@
     }
 
     .status-bar {
-      max-width: 1280px;
-      margin: 10px auto 0;
+      margin-top: 10px;
       padding: 6px 10px;
       background: var(--surface-alt);
       border: 1px solid var(--border);
@@ -589,39 +615,42 @@
   </style>
 </head>
 <body>
-  <header>
+  <header id="mainHeader">
     <div class="header-top">
       <div class="title-group">
         <h1>Peter Dodge Descendants Explorer</h1>
-        <p>Bidirectional family-unit explorer (reads strictly from <code>people/</code> subfolder)</p>
+        <p>Bidirectional family-unit explorer (auto-scans <code>people/</code> on GitHub Pages or local folder)</p>
       </div>
       <div style="display:flex; gap:8px; flex-wrap:wrap;">
         <button id="themeToggleBtn" onclick="toggleDarkMode()" title="Switch between Light and Dark theme">🌙 Dark Mode</button>
         <button onclick="resetToRoot()">⌂ Reset to Peter Dodge</button>
+        <button id="headerToggleBtn" onclick="toggleHeaderCollapse()" title="Collapse or expand toolbar">▲ Collapse</button>
       </div>
     </div>
 
-    <div class="toolbar">
-      <label class="file-btn" title="Select your entire people/ folder at once">
-        📁 Load people/ Folder
-        <input type="file" id="folderInput" webkitdirectory directory multiple style="display:none" />
-      </label>
-      <label class="file-btn" title="Load individual .js or .json files">
-        📄 Load File(s)
-        <input type="file" id="filesInput" multiple accept=".js,.json" style="display:none" />
-      </label>
-      <button class="primary" onclick="openPersonModal('addChild')">+ Add Child Here</button>
-      <button class="accent" onclick="openPersonModal('edit')">✎ Edit Active Person</button>
-      <button class="amber" onclick="openExportModal()">⇩ Export / Save</button>
-      <select id="personSelect" style="min-width:210px; max-width:280px;" onchange="jumpToSelected(this.value)">
-        <option value="">Jump to any loaded person...</option>
-      </select>
-      <input type="text" id="filterInput" placeholder="Filter children by name/spouse..." oninput="renderTree()" style="min-width:190px;" />
-    </div>
+    <div class="header-collapsible">
+      <div class="toolbar">
+        <label class="file-btn" title="Select your entire people/ folder at once">
+          📁 Load people/ Folder
+          <input type="file" id="folderInput" webkitdirectory directory multiple style="display:none" />
+        </label>
+        <label class="file-btn" title="Load individual .js or .json files">
+          📄 Load File(s)
+          <input type="file" id="filesInput" multiple accept=".js,.json" style="display:none" />
+        </label>
+        <button class="primary" onclick="openPersonModal('addChild')">+ Add Child Here</button>
+        <button class="accent" onclick="openPersonModal('edit')">✎ Edit Active Person</button>
+        <button class="amber" onclick="openExportModal()">⇩ Export / Save</button>
+        <select id="personSelect" style="min-width:210px; max-width:280px;" onchange="jumpToSelected(this.value)">
+          <option value="">Jump to any loaded person...</option>
+        </select>
+        <input type="text" id="filterInput" placeholder="Filter children by name/spouse..." oninput="renderTree()" style="min-width:190px;" />
+      </div>
 
-    <div class="status-bar">
-      <span id="loadedSummary">Initializing tree from <code>people/</code>...</span>
-      <span id="personCount">0 people loaded</span>
+      <div class="status-bar">
+        <span id="loadedSummary">Initializing tree from <code>people/</code>...</span>
+        <span id="personCount">0 people loaded</span>
+      </div>
     </div>
   </header>
 
@@ -714,11 +743,13 @@
     const ROOT_ID = "g1_peter_dodge";
     const STORAGE_KEY = "peter_dodge_tree_edits_v1";
     const THEME_KEY = "peter_dodge_theme_v1";
+    const HEADER_COLLAPSED_KEY = "peter_dodge_header_collapsed_v1";
 
     const peopleMap = new Map();
     const loadedFiles = new Set();
     const attemptedScripts = new Set();
     let activePersonId = ROOT_ID;
+    let githubScanStatus = "";
 
     function applyTheme(theme) {
       const isDark = theme === "dark";
@@ -735,7 +766,22 @@
       applyTheme(next);
     }
 
+    function applyHeaderCollapsed(collapsed) {
+      const header = document.getElementById("mainHeader");
+      const btn = document.getElementById("headerToggleBtn");
+      if (header) header.classList.toggle("collapsed", collapsed);
+      if (btn) btn.textContent = collapsed ? "▼ Expand" : "▲ Collapse";
+    }
+
+    function toggleHeaderCollapse() {
+      const header = document.getElementById("mainHeader");
+      const next = !header.classList.contains("collapsed");
+      localStorage.setItem(HEADER_COLLAPSED_KEY, next ? "1" : "0");
+      applyHeaderCollapsed(next);
+    }
+
     applyTheme(localStorage.getItem(THEME_KEY) || "light");
+    applyHeaderCollapsed(localStorage.getItem(HEADER_COLLAPSED_KEY) === "1");
 
     function slugifyName(name) {
       return name
@@ -771,20 +817,26 @@
 
     window.registerFamilyUnit = registerFamilyUnit;
 
-    function loadScriptFromPeople(slug) {
-      if (!slug) return;
-      const src = "people/" + slug + ".js";
+    function loadScriptFileFromPeople(filename) {
+      if (!filename) return;
+      const cleanName = filename.endsWith(".js") ? filename : (filename + ".js");
+      const src = "people/" + cleanName;
       if (attemptedScripts.has(src)) return;
       attemptedScripts.add(src);
       const s = document.createElement("script");
       s.src = src;
       s.async = true;
       s.onload = () => {
-        loadedFiles.add(slug + ".js");
+        loadedFiles.add(cleanName);
         refreshUI();
       };
       s.onerror = () => {};
       document.head.appendChild(s);
+    }
+
+    function loadScriptFromPeople(slug) {
+      if (!slug) return;
+      loadScriptFileFromPeople(slug + ".js");
     }
 
     function discoverChildScripts() {
@@ -792,6 +844,40 @@
         const slug = slugifyName(person.name);
         if (slug) loadScriptFromPeople(slug);
       });
+    }
+
+    // Automatically scan the entire people/ directory when hosted on GitHub Pages
+    async function autoLoadFromGitHubPages() {
+      const host = window.location.hostname || "";
+      if (!host.endsWith(".github.io")) return false;
+
+      const owner = host.split(".")[0];
+      const pathParts = (window.location.pathname || "/").split("/").filter(Boolean);
+      const repo = pathParts.length > 0 ? pathParts[0] : `${owner}.github.io`;
+      const apiUrl = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents/people`;
+
+      try {
+        githubScanStatus = `Scanning GitHub repo (${owner}/${repo}/people)...`;
+        refreshUI();
+        const res = await fetch(apiUrl, { headers: { "Accept": "application/vnd.github.v3+json" } });
+        if (!res.ok) {
+          githubScanStatus = "";
+          return false;
+        }
+        const entries = await res.json();
+        if (!Array.isArray(entries)) {
+          githubScanStatus = "";
+          return false;
+        }
+        const jsFiles = entries.filter(item => item && item.type === "file" && item.name && item.name.endsWith(".js"));
+        githubScanStatus = `GitHub Pages auto-loaded ${jsFiles.length} file${jsFiles.length === 1 ? "" : "s"} from people/`;
+        jsFiles.forEach(item => loadScriptFileFromPeople(item.name));
+        refreshUI();
+        return jsFiles.length > 0;
+      } catch (err) {
+        githubScanStatus = "";
+        return false;
+      }
     }
 
     function saveToLocalStorage() {
@@ -856,9 +942,13 @@
       const summary = document.getElementById("loadedSummary");
       const countEl = document.getElementById("personCount");
       const filesArr = Array.from(loadedFiles);
-      summary.textContent = filesArr.length > 0
-        ? "Loaded from people/: " + filesArr.slice(0, 6).join(", ") + (filesArr.length > 6 ? ` (+${filesArr.length - 6} more)` : "")
-        : "Waiting for people/ files (or use Load people/ Folder)...";
+      if (githubScanStatus) {
+        summary.textContent = githubScanStatus;
+      } else {
+        summary.textContent = filesArr.length > 0
+          ? "Loaded from people/: " + filesArr.slice(0, 6).join(", ") + (filesArr.length > 6 ? ` (+${filesArr.length - 6} more)` : "")
+          : "Waiting for people/ files (or use Load people/ Folder)...";
+      }
       countEl.textContent = `${peopleMap.size} people loaded`;
 
       const sel = document.getElementById("personSelect");
@@ -891,7 +981,7 @@
         stage.innerHTML = `
           <div class="empty-children">
             <h3 style="margin-top:0;">No people loaded yet</h3>
-            <p>Place your <code>.js</code> files inside the <strong><code>people/</code></strong> subfolder next to <code>dodge_tree_main.html</code>, or click <strong>📁 Load people/ Folder</strong> above.</p>
+            <p>Place your <code>.js</code> files inside the <strong><code>people/</code></strong> subfolder next to <code>index.html</code>, or click <strong>📁 Load people/ Folder</strong> above.</p>
           </div>`;
         return;
       }
@@ -1175,7 +1265,7 @@
     document.getElementById("folderInput").addEventListener("change", e => handleFileList(e.target.files));
     document.getElementById("filesInput").addEventListener("change", e => handleFileList(e.target.files));
 
-    // Initial boot: load cached browser edits, then load root & core branch files strictly from people/
+    // Initial boot: load cached browser edits, scan GitHub Pages people/ dir if hosted, and load starter seeds
     loadFromLocalStorage();
     const initialSeeds = [
       "peter_dodge_of_stopworth",
@@ -1195,6 +1285,7 @@
       "john_rathbone_jr"
     ];
     initialSeeds.forEach(loadScriptFromPeople);
+    autoLoadFromGitHubPages();
     refreshUI();
   </script>
 </body>
