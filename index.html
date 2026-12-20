@@ -6,74 +6,60 @@
   <title>Peter Dodge Descendants Explorer</title>
   <style>
     :root {
-      --bg: #f1f5f9;
+      --bg: #f4f6f9;
       --surface: #ffffff;
       --surface-alt: #f8fafc;
       --border: #cbd5e1;
-      --border-strong: #94a3b8;
-      --text: #0f172a;
-      --text-muted: #475569;
-      --text-subtle: #64748b;
+      --border-soft: #e2e8f0;
+      --text: #1e293b;
+      --text-muted: #64748b;
       --primary: #1e3a8a;
       --primary-hover: #1d4ed8;
-      --accent: #2563eb;
+      --primary-light: #dbeafe;
+      --primary-text: #ffffff;
       --line: #94a3b8;
       --male-bg: #eff6ff;
-      --male-border: #3b82f6;
-      --male-badge: #1d4ed8;
+      --male-border: #93c5fd;
       --female-bg: #fdf2f8;
-      --female-border: #ec4899;
-      --female-badge: #be185d;
+      --female-border: #f9a8d4;
       --unknown-bg: #f8fafc;
-      --unknown-border: #94a3b8;
-      --unknown-badge: #475569;
-      --active-card-bg: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
-      --active-card-border: #172554;
-      --parent-card-bg: #ffffff;
-      --parent-card-border: #64748b;
-      --btn-bg: #ffffff;
-      --btn-hover: #e2e8f0;
-      --modal-bg: #ffffff;
-      --input-bg: #ffffff;
-      --shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+      --unknown-border: #cbd5e1;
+      --badge-bg: #e2e8f0;
+      --badge-text: #334155;
+      --green: #059669;
+      --green-hover: #047857;
+      --amber: #d97706;
+      --amber-hover: #b45309;
+      --red: #dc2626;
+      --red-hover: #b91c1c;
+      --shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
     }
 
     body.dark {
-      --bg: #0b1120;
+      --bg: #0f172a;
       --surface: #1e293b;
       --surface-alt: #0f172a;
       --border: #334155;
-      --border-strong: #475569;
+      --border-soft: #283548;
       --text: #f1f5f9;
-      --text-muted: #cbd5e1;
-      --text-subtle: #94a3b8;
-      --primary: #3b82f6;
-      --primary-hover: #60a5fa;
-      --accent: #60a5fa;
+      --text-muted: #94a3b8;
+      --primary: #2563eb;
+      --primary-hover: #3b82f6;
+      --primary-light: #1e3a8a;
+      --primary-text: #ffffff;
       --line: #475569;
       --male-bg: #172554;
-      --male-border: #3b82f6;
-      --male-badge: #93c5fd;
-      --female-bg: #500724;
-      --female-border: #f472b6;
-      --female-badge: #f9a8d4;
+      --male-border: #1d4ed8;
+      --female-bg: #4c0519;
+      --female-border: #9d174d;
       --unknown-bg: #1e293b;
-      --unknown-border: #64748b;
-      --unknown-badge: #cbd5e1;
-      --active-card-bg: linear-gradient(135deg, #1d4ed8 0%, #1e3a8a 100%);
-      --active-card-border: #60a5fa;
-      --parent-card-bg: #1e293b;
-      --parent-card-border: #64748b;
-      --btn-bg: #1e293b;
-      --btn-hover: #334155;
-      --modal-bg: #1e293b;
-      --input-bg: #0f172a;
-      --shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+      --unknown-border: #475569;
+      --badge-bg: #334155;
+      --badge-text: #e2e8f0;
+      --shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
@@ -86,16 +72,11 @@
     header {
       background: var(--surface);
       border-bottom: 1px solid var(--border);
-      padding: 12px 20px;
+      padding: 14px 20px;
       position: sticky;
       top: 0;
-      z-index: 40;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-      transition: padding 0.2s ease;
-    }
-
-    header.collapsed {
-      padding: 8px 20px;
+      z-index: 50;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
     }
 
     .header-top {
@@ -103,240 +84,250 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      max-width: 1280px;
-      margin: 0 auto;
+      gap: 10px;
     }
 
-    .title-group h1 {
+    .title-wrap h1 {
       margin: 0;
       font-size: 1.25rem;
       font-weight: 700;
-      color: var(--text);
-      transition: font-size 0.15s ease;
     }
 
-    header.collapsed .title-group h1 {
-      font-size: 1.05rem;
-    }
-
-    .title-group p {
+    .title-wrap p {
       margin: 2px 0 0;
       font-size: 0.82rem;
-      color: var(--text-subtle);
+      color: var(--text-muted);
     }
 
-    header.collapsed .title-group p {
-      display: none;
+    body.header-collapsed .collapsible-area {
+      display: none !important;
     }
 
-    .header-collapsible {
-      max-width: 1280px;
-      margin: 0 auto;
+    body.header-collapsed header {
+      padding: 8px 20px;
     }
 
-    header.collapsed .header-collapsible {
-      display: none;
-    }
-
-    .toolbar {
+    .btn-row {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 8px;
-      margin-top: 12px;
     }
 
-    button, .file-btn {
-      background: var(--btn-bg);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 7px 12px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      cursor: pointer;
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .search-status-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    button, .btn-label {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      transition: background 0.15s, border-color 0.15s, transform 0.1s;
-    }
-
-    header.collapsed .header-top button {
-      padding: 5px 10px;
-      font-size: 0.8rem;
-    }
-
-    button:hover, .file-btn:hover {
-      background: var(--btn-hover);
-      border-color: var(--border-strong);
-    }
-
-    button:active {
-      transform: translateY(1px);
-    }
-
-    button.primary {
-      background: #16a34a;
-      color: #ffffff;
-      border-color: #15803d;
-    }
-
-    button.primary:hover {
-      background: #15803d;
-    }
-
-    button.accent {
-      background: #2563eb;
-      color: #ffffff;
-      border-color: #1d4ed8;
-    }
-
-    button.accent:hover {
-      background: #1d4ed8;
-    }
-
-    button.amber {
-      background: #d97706;
-      color: #ffffff;
-      border-color: #b45309;
-    }
-
-    button.amber:hover {
-      background: #b45309;
-    }
-
-    button.danger {
-      background: #dc2626;
-      color: #ffffff;
-      border-color: #b91c1c;
-    }
-
-    button.danger:hover {
-      background: #b91c1c;
-    }
-
-    select, input[type="text"], textarea {
-      background: var(--input-bg);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 7px 10px;
-      font-size: 0.85rem;
-      font-family: inherit;
-    }
-
-    select:focus, input[type="text"]:focus, textarea:focus {
-      outline: 2px solid var(--accent);
-      border-color: transparent;
-    }
-
-    .status-bar {
-      margin-top: 10px;
-      padding: 6px 10px;
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
+      padding: 7px 12px;
       border-radius: 6px;
-      font-size: 0.78rem;
-      color: var(--text-muted);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.08s ease;
     }
 
-    main {
-      max-width: 1280px;
-      margin: 20px auto 60px;
-      padding: 0 20px;
+    button:hover, .btn-label:hover {
+      border-color: var(--primary);
+      background: var(--primary-light);
+    }
+
+    button:active { transform: translateY(1px); }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--primary-text);
+      border-color: var(--primary);
+    }
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      border-color: var(--primary-hover);
+      color: #fff;
+    }
+
+    .btn-green {
+      background: var(--green);
+      color: #fff;
+      border-color: var(--green);
+    }
+    .btn-green:hover {
+      background: var(--green-hover);
+      border-color: var(--green-hover);
+      color: #fff;
+    }
+
+    .btn-amber {
+      background: var(--amber);
+      color: #fff;
+      border-color: var(--amber);
+    }
+    .btn-amber:hover {
+      background: var(--amber-hover);
+      border-color: var(--amber-hover);
+      color: #fff;
+    }
+
+    .btn-github {
+      background: #24292f;
+      color: #ffffff;
+      border-color: #24292f;
+    }
+    body.dark .btn-github {
+      background: #2ea043;
+      border-color: #2ea043;
+    }
+    .btn-github:hover {
+      opacity: 0.92;
+      color: #ffffff;
+    }
+
+    .btn-danger {
+      background: var(--red);
+      color: #fff;
+      border-color: var(--red);
+    }
+    .btn-danger:hover {
+      background: var(--red-hover);
+      border-color: var(--red-hover);
+      color: #fff;
+    }
+
+    input[type="file"] { display: none; }
+
+    select, input[type="text"], input[type="password"], input[type="number"], textarea {
+      padding: 7px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font-size: 0.85rem;
+    }
+
+    #jumpSelect {
+      min-width: 280px;
+      max-width: 100%;
+    }
+
+    .status-pill {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      background: var(--surface-alt);
+      border: 1px solid var(--border-soft);
+      padding: 5px 10px;
+      border-radius: 999px;
     }
 
     .breadcrumbs {
+      max-width: 1200px;
+      margin: 14px auto 0;
+      padding: 0 20px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 6px;
-      margin-bottom: 22px;
       font-size: 0.82rem;
-      color: var(--text-muted);
     }
 
     .crumb {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 4px 11px;
+      color: var(--primary);
       cursor: pointer;
+      text-decoration: underline;
       font-weight: 500;
-      color: var(--text);
     }
+    body.dark .crumb { color: #60a5fa; }
 
-    .crumb:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
+    .crumb-sep { color: var(--text-muted); }
 
-    .crumb.current {
-      background: var(--accent);
-      color: #ffffff;
-      border-color: var(--accent);
-      cursor: default;
-    }
-
-    .tree-stage {
+    main {
+      max-width: 1200px;
+      margin: 16px auto 60px;
+      padding: 0 20px;
       display: flex;
       flex-direction: column;
       align-items: center;
     }
 
-    .parent-wrapper {
+    /* Upward Parent Section */
+    .parent-zone {
       display: flex;
       flex-direction: column;
       align-items: center;
+      margin-bottom: 0;
     }
 
     .parent-card {
-      background: var(--parent-card-bg);
-      border: 2px dashed var(--parent-card-border);
-      border-radius: 12px;
-      padding: 12px 18px;
-      min-width: 280px;
-      max-width: 440px;
+      background: var(--surface);
+      border: 1.5px dashed var(--border);
+      border-radius: 10px;
+      padding: 10px 18px;
       text-align: center;
       cursor: pointer;
-      box-shadow: var(--shadow);
-      transition: transform 0.15s, border-color 0.15s;
+      transition: all 0.15s ease;
+      min-width: 240px;
+      max-width: 340px;
     }
 
     .parent-card:hover {
+      border-color: var(--primary);
       transform: translateY(-2px);
-      border-color: var(--accent);
+      box-shadow: var(--shadow);
     }
 
-    .parent-label {
-      font-size: 0.7rem;
+    .parent-card .role-label {
+      font-size: 0.72rem;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--text-subtle);
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
       font-weight: 700;
-      margin-bottom: 4px;
     }
 
-    .connector-v {
-      width: 3px;
-      height: 30px;
+    .parent-card .p-name {
+      font-weight: 700;
+      font-size: 0.96rem;
+      margin: 2px 0;
+    }
+
+    .parent-card .p-dates {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .v-stem {
+      width: 2px;
+      height: 26px;
       background: var(--line);
     }
 
+    /* Active Focus Card */
     .active-card {
-      background: var(--active-card-bg);
-      border: 2px solid var(--active-card-border);
-      color: #ffffff;
-      border-radius: 16px;
-      padding: 20px 26px;
+      background: var(--primary);
+      color: var(--primary-text);
+      border-radius: 12px;
+      padding: 18px 24px;
       width: 100%;
-      max-width: 560px;
-      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.25);
+      max-width: 520px;
+      box-shadow: var(--shadow);
       text-align: center;
       position: relative;
     }
@@ -350,116 +341,104 @@
     }
 
     .badge {
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 3px 9px;
+      display: inline-block;
+      padding: 2px 9px;
       border-radius: 999px;
+      font-size: 0.73rem;
+      font-weight: 700;
       background: rgba(255, 255, 255, 0.18);
       color: #ffffff;
     }
 
-    .badge.status-confirmed { background: rgba(34, 197, 94, 0.28); color: #dcfce7; }
-    .badge.status-proposed { background: rgba(245, 158, 11, 0.32); color: #fef3c7; }
-    .badge.status-dna { background: rgba(168, 85, 247, 0.32); color: #f3e8ff; }
-
     .active-card h2 {
-      margin: 4px 0 6px;
-      font-size: 1.55rem;
-      font-weight: 800;
-      letter-spacing: -0.01em;
+      margin: 0 0 4px;
+      font-size: 1.45rem;
     }
 
     .active-dates {
-      font-size: 0.95rem;
+      font-size: 0.9rem;
       opacity: 0.92;
-      font-weight: 500;
+      margin-bottom: 6px;
     }
 
     .active-spouse {
-      margin-top: 6px;
-      font-size: 0.88rem;
+      font-size: 0.85rem;
       opacity: 0.9;
+      margin-bottom: 6px;
     }
 
     .active-note {
-      margin-top: 10px;
-      font-size: 0.83rem;
-      line-height: 1.45;
-      background: rgba(0, 0, 0, 0.2);
-      padding: 9px 12px;
+      font-size: 0.82rem;
+      opacity: 0.88;
+      line-height: 1.4;
+      margin-top: 8px;
+      background: rgba(0, 0, 0, 0.14);
+      padding: 8px 12px;
       border-radius: 8px;
-      color: #f8fafc;
     }
 
     .active-actions {
-      margin-top: 14px;
       display: flex;
-      flex-wrap: wrap;
       justify-content: center;
+      flex-wrap: wrap;
       gap: 8px;
+      margin-top: 14px;
     }
 
     .active-actions button {
-      background: rgba(255, 255, 255, 0.14);
-      border-color: rgba(255, 255, 255, 0.35);
-      color: #ffffff;
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
       font-size: 0.8rem;
+      padding: 5px 10px;
     }
 
     .active-actions button:hover {
-      background: rgba(255, 255, 255, 0.26);
+      background: rgba(255, 255, 255, 0.28);
     }
 
-    .children-section {
+    /* Connecting Horizontal Bar & Children Grid */
+    .children-connector {
       width: 100%;
       display: flex;
       flex-direction: column;
       align-items: center;
     }
 
-    .children-header {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      padding: 5px 14px;
-      border-radius: 999px;
-      font-size: 0.8rem;
-      font-weight: 700;
-      color: var(--text-muted);
+    .h-bar {
+      width: 78%;
+      max-width: 920px;
+      height: 2px;
+      background: var(--line);
     }
 
-    .horizontal-bar {
-      width: 82%;
-      max-width: 960px;
-      height: 3px;
-      background: var(--line);
-      margin-top: 12px;
-      border-radius: 2px;
+    .children-header {
+      margin: 10px 0 12px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
     }
 
     .children-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-      gap: 16px;
       width: 100%;
-      margin-top: 18px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 14px;
     }
 
     .child-card {
-      background: var(--surface);
-      border: 2px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 16px;
+      border-radius: 10px;
+      padding: 14px;
+      border: 1.5px solid var(--unknown-border);
+      background: var(--unknown-bg);
       cursor: pointer;
-      box-shadow: var(--shadow);
-      transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+      transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-    }
-
-    .child-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--accent);
+      position: relative;
     }
 
     .child-card.sex-M {
@@ -472,9 +451,10 @@
       border-color: var(--female-border);
     }
 
-    .child-card.sex-U {
-      background: var(--unknown-bg);
-      border-color: var(--unknown-border);
+    .child-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow);
+      border-color: var(--primary);
     }
 
     .child-top {
@@ -485,70 +465,63 @@
       margin-bottom: 6px;
     }
 
-    .sex-pill {
+    .c-badge {
       font-size: 0.7rem;
       font-weight: 700;
-      padding: 2px 8px;
+      padding: 2px 7px;
       border-radius: 999px;
-      background: rgba(125, 125, 125, 0.14);
+      background: var(--badge-bg);
+      color: var(--badge-text);
     }
 
-    .sex-M .sex-pill { color: var(--male-badge); }
-    .sex-F .sex-pill { color: var(--female-badge); }
-    .sex-U .sex-pill { color: var(--unknown-badge); }
-
-    .gen-pill {
-      font-size: 0.72rem;
-      color: var(--text-subtle);
-      font-weight: 600;
-    }
-
-    .child-name {
-      font-size: 1.05rem;
+    .c-name {
       font-weight: 700;
-      color: var(--text);
+      font-size: 1rem;
       margin-bottom: 4px;
     }
 
-    .child-dates {
-      font-size: 0.82rem;
+    .c-dates {
+      font-size: 0.8rem;
       color: var(--text-muted);
       margin-bottom: 4px;
     }
 
-    .child-spouse {
+    .c-spouse {
       font-size: 0.78rem;
-      color: var(--text-subtle);
-      margin-bottom: 8px;
+      color: var(--text-muted);
+      font-style: italic;
+      margin-bottom: 6px;
     }
 
-    .child-footer {
+    .c-footer {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border-soft);
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding-top: 8px;
-      border-top: 1px solid rgba(148, 163, 184, 0.25);
       font-size: 0.76rem;
       font-weight: 600;
-      color: var(--accent);
+      color: var(--primary);
     }
+    body.dark .c-footer { color: #60a5fa; }
 
-    .empty-children {
-      background: var(--surface);
-      border: 1px dashed var(--border-strong);
-      border-radius: 12px;
-      padding: 24px;
+    .empty-kids {
       text-align: center;
+      padding: 26px;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 10px;
       color: var(--text-muted);
-      max-width: 480px;
-      margin-top: 16px;
+      max-width: 460px;
+      width: 100%;
     }
 
-    /* Modal */
+    /* Modals */
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(15, 23, 42, 0.65);
+      background: rgba(15, 23, 42, 0.6);
       display: none;
       align-items: center;
       justify-content: center;
@@ -556,116 +529,133 @@
       padding: 16px;
     }
 
-    .modal-backdrop.open {
-      display: flex;
-    }
+    .modal-backdrop.open { display: flex; }
 
     .modal {
-      background: var(--modal-bg);
+      background: var(--surface);
       color: var(--text);
       border: 1px solid var(--border);
-      border-radius: 14px;
+      border-radius: 12px;
       width: 100%;
       max-width: 520px;
       max-height: 90vh;
       overflow-y: auto;
-      padding: 20px 22px;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+      padding: 20px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
     }
 
     .modal h3 {
-      margin: 0 0 14px;
+      margin: 0 0 12px;
       font-size: 1.15rem;
     }
 
     .form-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 12px;
+      gap: 10px;
     }
 
     .form-group {
       display: flex;
       flex-direction: column;
       gap: 4px;
+      margin-bottom: 10px;
     }
 
-    .form-group.full {
-      grid-column: 1 / -1;
-    }
+    .form-group.full { grid-column: 1 / -1; }
 
     .form-group label {
       font-size: 0.78rem;
-      font-weight: 600;
+      font-weight: 700;
       color: var(--text-muted);
     }
 
-    .modal-actions {
+    .modal-footer {
       display: flex;
-      justify-content: flex-end;
-      gap: 8px;
-      margin-top: 18px;
+      justify-content: space-between;
+      align-items: center;
       flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-soft);
     }
 
-    @media (max-width: 640px) {
-      .form-grid { grid-template-columns: 1fr; }
-      .active-card h2 { font-size: 1.3rem; }
+    .gh-log {
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 8px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.78rem;
+      max-height: 160px;
+      overflow-y: auto;
+      white-space: pre-wrap;
+      display: none;
+    }
+
+    .gh-log.visible { display: block; }
+
+    .helper-text {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+      margin: 0 0 10px;
     }
   </style>
 </head>
 <body>
-  <header id="mainHeader">
+  <header>
     <div class="header-top">
-      <div class="title-group">
+      <div class="title-wrap">
         <h1>Peter Dodge Descendants Explorer</h1>
-        <p>Bidirectional family-unit explorer (auto-scans <code>people/</code> on GitHub Pages or local folder)</p>
+        <p class="collapsible-area">Bidirectional family-unit explorer (auto-scans <code>people/</code> on GitHub Pages or local folder)</p>
       </div>
-      <div style="display:flex; gap:8px; flex-wrap:wrap;">
-        <button id="themeToggleBtn" onclick="toggleDarkMode()" title="Switch between Light and Dark theme">🌙 Dark Mode</button>
+      <div class="btn-row">
+        <button id="themeBtn" onclick="toggleTheme()">🌙 Dark Mode</button>
         <button onclick="resetToRoot()">⌂ Reset to Peter Dodge</button>
-        <button id="headerToggleBtn" onclick="toggleHeaderCollapse()" title="Collapse or expand toolbar">▲ Collapse</button>
+        <button id="collapseBtn" onclick="toggleHeader()">▲ Collapse</button>
       </div>
     </div>
 
-    <div class="header-collapsible">
-      <div class="toolbar">
-        <label class="file-btn" title="Select your entire people/ folder at once">
-          📁 Load people/ Folder
-          <input type="file" id="folderInput" webkitdirectory directory multiple style="display:none" />
-        </label>
-        <label class="file-btn" title="Load individual .js or .json files">
-          📄 Load File(s)
-          <input type="file" id="filesInput" multiple accept=".js,.json" style="display:none" />
-        </label>
-        <button class="primary" onclick="openPersonModal('addChild')">+ Add Child Here</button>
-        <button class="accent" onclick="openPersonModal('edit')">✎ Edit Active Person</button>
-        <button class="amber" onclick="openExportModal()">⇩ Export / Save</button>
-        <select id="personSelect" style="min-width:210px; max-width:280px;" onchange="jumpToSelected(this.value)">
-          <option value="">Jump to any loaded person...</option>
-        </select>
-        <input type="text" id="filterInput" placeholder="Filter children by name/spouse..." oninput="renderTree()" style="min-width:190px;" />
+    <div class="collapsible-area">
+      <div class="toolbar-row">
+        <div class="btn-row">
+          <label class="btn-label" for="folderInput">📁 Load people/ Folder</label>
+          <input type="file" id="folderInput" webkitdirectory directory multiple onchange="handleFileUpload(event)" />
+
+          <label class="btn-label" for="fileInput">📄 Load File(s)</label>
+          <input type="file" id="fileInput" multiple accept=".js,.json" onchange="handleFileUpload(event)" />
+
+          <button class="btn-green" onclick="openPersonModal('add')">+ Add Child Here</button>
+          <button onclick="openPersonModal('edit')">✎ Edit Active Person</button>
+          <button class="btn-amber" onclick="openExportModal()">⇩ Export / Save</button>
+          <button class="btn-github" onclick="openGithubModal()">⬆ Push to GitHub</button>
+        </div>
       </div>
 
-      <div class="status-bar">
-        <span id="loadedSummary">Initializing tree from <code>people/</code>...</span>
-        <span id="personCount">0 people loaded</span>
+      <div class="search-status-row">
+        <select id="jumpSelect" onchange="jumpToSelected(this.value)">
+          <option value="">Jump to any loaded person...</option>
+        </select>
+        <input type="text" id="filterInput" placeholder="Filter jump list by name or year..." oninput="refreshJumpDropdown()" />
+        <span class="status-pill" id="statusPill">Initializing tree from people/ ... 0 people loaded</span>
       </div>
     </div>
   </header>
 
-  <main>
-    <div class="breadcrumbs" id="breadcrumbs"></div>
-    <div class="tree-stage" id="treeStage"></div>
-  </main>
+  <nav class="breadcrumbs" id="breadcrumbs"></nav>
+
+  <main id="treeContainer"></main>
 
   <!-- Add / Edit Person Modal -->
   <div class="modal-backdrop" id="personModalBackdrop">
     <div class="modal">
       <h3 id="personModalTitle">Add Child</h3>
       <form id="personForm" onsubmit="savePersonForm(event)">
-        <input type="hidden" id="formMode" />
-        <input type="hidden" id="formOriginalId" />
+        <input type="hidden" id="formMode" value="add" />
+        <input type="hidden" id="formPersonId" value="" />
         <div class="form-grid">
           <div class="form-group full">
             <label for="fName">Full Name *</label>
@@ -681,7 +671,7 @@
           </div>
           <div class="form-group">
             <label for="fGen">Generation #</label>
-            <input type="text" id="fGen" placeholder="e.g. 2" />
+            <input type="number" id="fGen" value="1" />
           </div>
           <div class="form-group">
             <label for="fBirth">Birth Date</label>
@@ -689,7 +679,7 @@
           </div>
           <div class="form-group">
             <label for="fDeath">Death Date</label>
-            <input type="text" id="fDeath" placeholder="e.g. 1325" />
+            <input type="text" id="fDeath" placeholder="e.g. 1325 or Living" />
           </div>
           <div class="form-group full">
             <label for="fSpouse">Spouse(s)</label>
@@ -705,263 +695,116 @@
           </div>
           <div class="form-group">
             <label for="fParentId">Parent ID</label>
-            <input type="text" id="fParentId" placeholder="Leave blank if root" />
+            <input type="text" id="fParentId" placeholder="Leave blank for root" />
           </div>
           <div class="form-group full">
             <label for="fNote">Notes / Location</label>
-            <textarea id="fNote" rows="3" placeholder="Historical notes, town, or sources..."></textarea>
+            <textarea id="fNote" rows="3" placeholder="Location, historical notes, sources..."></textarea>
           </div>
         </div>
-        <div class="modal-actions">
-          <button type="button" class="danger" id="deletePersonBtn" style="margin-right:auto; display:none;" onclick="deleteCurrentPerson()">🗑 Delete</button>
-          <button type="button" onclick="closePersonModal()">Cancel</button>
-          <button type="submit" class="primary">Save Person</button>
+        <div class="modal-footer">
+          <button type="button" class="btn-danger" id="deletePersonBtn" onclick="deleteActivePerson()">🗑 Delete</button>
+          <div class="btn-row">
+            <button type="button" onclick="closePersonModal()">Cancel</button>
+            <button type="submit" class="btn-primary">Save Person</button>
+          </div>
         </div>
       </form>
     </div>
   </div>
 
-  <!-- Export Modal -->
+  <!-- Export & Save Modal -->
   <div class="modal-backdrop" id="exportModalBackdrop">
     <div class="modal">
       <h3>Export &amp; Save Family-Unit Files</h3>
-      <p style="font-size:0.85rem; color:var(--text-muted); margin-top:0;">
+      <p class="helper-text">
         Save the active person and their immediate children as a <code>people/&lt;name&gt;.js</code> family-unit file, or back up your entire loaded tree.
       </p>
-      <div style="display:flex; flex-direction:column; gap:10px; margin-top:14px;">
-        <button class="primary" onclick="exportActiveFamilyUnit()">⇩ Save Active Person File (people/&lt;slug&gt;.js)</button>
-        <button class="accent" onclick="exportAllJson()">⇩ Download Full Tree Backup (.json)</button>
-        <button class="danger" onclick="clearBrowserEdits()">↺ Clear Saved Browser Edits</button>
+      <div class="btn-row" style="flex-direction: column; align-items: stretch;">
+        <button class="btn-primary" onclick="downloadActivePersonJs()">⇩ Save Active Person File (people/&lt;slug&gt;.js)</button>
+        <button onclick="downloadFullBackupJson()">⇩ Download Full Tree Backup (.json)</button>
+        <button class="btn-danger" onclick="clearBrowserEdits()">↺ Clear Saved Browser Edits</button>
       </div>
-      <div class="modal-actions">
-        <button type="button" onclick="closeExportModal()">Close</button>
+      <div class="modal-footer">
+        <span></span>
+        <button onclick="closeExportModal()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Push Directly to GitHub Modal -->
+  <div class="modal-backdrop" id="githubModalBackdrop">
+    <div class="modal">
+      <h3>⬆ Push Directly to GitHub</h3>
+      <p class="helper-text">
+        Commit new or edited family-unit files straight into your GitHub repository's <code>people/</code> folder from your browser using a GitHub Personal Access Token (with <strong>Contents: Read and write</strong> permission).
+      </p>
+
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="ghOwner">GitHub Username</label>
+          <input type="text" id="ghOwner" value="TheCooler1138" />
+        </div>
+        <div class="form-group">
+          <label for="ghRepo">Repository Name</label>
+          <input type="text" id="ghRepo" value="PeterDodgeTree" />
+        </div>
+        <div class="form-group">
+          <label for="ghBranch">Branch</label>
+          <input type="text" id="ghBranch" value="main" />
+        </div>
+        <div class="form-group">
+          <label for="ghFolder">Target Folder</label>
+          <input type="text" id="ghFolder" value="people" />
+        </div>
+        <div class="form-group full">
+          <label for="ghToken">GitHub Personal Access Token (PAT)</label>
+          <input type="password" id="ghToken" placeholder="github_pat_... or ghp_..." />
+          <label style="display:flex; align-items:center; gap:6px; font-weight:500; margin-top:4px; cursor:pointer;">
+            <input type="checkbox" id="ghRememberToken" checked /> Remember token in this browser (localStorage)
+          </label>
+        </div>
+      </div>
+
+      <div class="btn-row" style="flex-direction: column; align-items: stretch; margin-top: 8px;">
+        <button class="btn-github" id="ghPushActiveBtn" onclick="pushActiveToGithub()">
+          ⬆ Push Active Person File (people/&lt;slug&gt;.js)
+        </button>
+        <button class="btn-primary" id="ghPushModifiedBtn" onclick="pushAllModifiedToGithub()">
+          ⬆ Push All Unsaved Browser Edits (<span id="dirtyCountLabel">0</span> file(s))
+        </button>
+      </div>
+
+      <div class="gh-log" id="ghLog"></div>
+
+      <div class="modal-footer">
+        <button type="button" onclick="forgetGithubToken()">Forget Saved Token</button>
+        <button type="button" onclick="closeGithubModal()">Close</button>
       </div>
     </div>
   </div>
 
   <script>
-    const ROOT_ID = "g1_peter_dodge";
-    const STORAGE_KEY = "peter_dodge_tree_edits_v1";
-    const THEME_KEY = "peter_dodge_theme_v1";
-    const HEADER_COLLAPSED_KEY = "peter_dodge_header_collapsed_v1";
+    const ROOT_ID = "g1_peter_dodge_stopworth";
+    const STORAGE_KEY_EDITS = "peter_dodge_tree_edits_v1";
+    const STORAGE_KEY_DIRTY = "peter_dodge_tree_dirty_parents_v1";
+    const STORAGE_KEY_THEME = "peter_dodge_tree_theme_v1";
+    const STORAGE_KEY_COLLAPSE = "peter_dodge_tree_collapse_v1";
+    const STORAGE_KEY_GH = "peter_dodge_tree_gh_cfg_v1";
 
     const peopleMap = new Map();
-    const loadedFiles = new Set();
-    const attemptedScripts = new Set();
+    const loadedScripts = new Set();
+    const dirtyParentIds = new Set();
     let activePersonId = ROOT_ID;
-    let githubScanStatus = "";
+    let loadedFileCount = 0;
 
-    function applyTheme(theme) {
-      const isDark = theme === "dark";
-      document.body.classList.toggle("dark", isDark);
-      const btn = document.getElementById("themeToggleBtn");
-      if (btn) {
-        btn.textContent = isDark ? "☀️ Light Mode" : "🌙 Dark Mode";
-      }
-    }
-
-    function toggleDarkMode() {
-      const next = document.body.classList.contains("dark") ? "light" : "dark";
-      localStorage.setItem(THEME_KEY, next);
-      applyTheme(next);
-    }
-
-    function applyHeaderCollapsed(collapsed) {
-      const header = document.getElementById("mainHeader");
-      const btn = document.getElementById("headerToggleBtn");
-      if (header) header.classList.toggle("collapsed", collapsed);
-      if (btn) btn.textContent = collapsed ? "▼ Expand" : "▲ Collapse";
-    }
-
-    function toggleHeaderCollapse() {
-      const header = document.getElementById("mainHeader");
-      const next = !header.classList.contains("collapsed");
-      localStorage.setItem(HEADER_COLLAPSED_KEY, next ? "1" : "0");
-      applyHeaderCollapsed(next);
-    }
-
-    applyTheme(localStorage.getItem(THEME_KEY) || "light");
-    applyHeaderCollapsed(localStorage.getItem(HEADER_COLLAPSED_KEY) === "1");
-
-    function slugifyName(name) {
-      return name
-        .toLowerCase()
+    function slugify(name) {
+      return (name || "unknown")
         .replace(/\(.*?\)/g, "")
+        .trim()
+        .toLowerCase()
         .replace(/[^a-z0-9]+/g, "_")
-        .replace(/^_+|_+$/g, "");
-    }
-
-    function registerFamilyUnit(fileName, records) {
-      if (fileName) loadedFiles.add(fileName);
-      if (!Array.isArray(records)) return;
-      records.forEach(raw => {
-        if (!raw || !raw.id) return;
-        const existing = peopleMap.get(raw.id) || {};
-        peopleMap.set(raw.id, {
-          id: raw.id,
-          name: raw.name || existing.name || "Unknown",
-          sex: (raw.sex || existing.sex || "U").toUpperCase(),
-          birth: raw.birth || existing.birth || "Unknown",
-          death: raw.death || existing.death || "Unknown",
-          gen: raw.gen !== undefined ? raw.gen : (existing.gen !== undefined ? existing.gen : ""),
-          parentId: raw.parentId !== undefined ? raw.parentId : (existing.parentId || null),
-          spouse: raw.spouse || existing.spouse || "",
-          status: raw.status || existing.status || "Confirmed",
-          note: raw.note || existing.note || ""
-        });
-      });
-      saveToLocalStorage();
-      refreshUI();
-      discoverChildScripts();
-    }
-
-    window.registerFamilyUnit = registerFamilyUnit;
-
-    function loadScriptFileFromPeople(filename) {
-      if (!filename) return;
-      const cleanName = filename.endsWith(".js") ? filename : (filename + ".js");
-      const src = "people/" + cleanName;
-      if (attemptedScripts.has(src)) return;
-      attemptedScripts.add(src);
-      const s = document.createElement("script");
-      s.src = src;
-      s.async = true;
-      s.onload = () => {
-        loadedFiles.add(cleanName);
-        refreshUI();
-      };
-      s.onerror = () => {};
-      document.head.appendChild(s);
-    }
-
-    function loadScriptFromPeople(slug) {
-      if (!slug) return;
-      loadScriptFileFromPeople(slug + ".js");
-    }
-
-    function discoverChildScripts() {
-      peopleMap.forEach(person => {
-        const slug = slugifyName(person.name);
-        if (slug) loadScriptFromPeople(slug);
-      });
-    }
-
-    // Automatically scan the entire people/ directory when hosted on GitHub Pages
-    async function autoLoadFromGitHubPages() {
-      const host = window.location.hostname || "";
-      if (!host.endsWith(".github.io")) return false;
-
-      const owner = host.split(".")[0];
-      const pathParts = (window.location.pathname || "/").split("/").filter(Boolean);
-      const repo = pathParts.length > 0 ? pathParts[0] : `${owner}.github.io`;
-      const apiUrl = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents/people`;
-
-      try {
-        githubScanStatus = `Scanning GitHub repo (${owner}/${repo}/people)...`;
-        refreshUI();
-        const res = await fetch(apiUrl, { headers: { "Accept": "application/vnd.github.v3+json" } });
-        if (!res.ok) {
-          githubScanStatus = "";
-          return false;
-        }
-        const entries = await res.json();
-        if (!Array.isArray(entries)) {
-          githubScanStatus = "";
-          return false;
-        }
-        const jsFiles = entries.filter(item => item && item.type === "file" && item.name && item.name.endsWith(".js"));
-        githubScanStatus = `GitHub Pages auto-loaded ${jsFiles.length} file${jsFiles.length === 1 ? "" : "s"} from people/`;
-        jsFiles.forEach(item => loadScriptFileFromPeople(item.name));
-        refreshUI();
-        return jsFiles.length > 0;
-      } catch (err) {
-        githubScanStatus = "";
-        return false;
-      }
-    }
-
-    function saveToLocalStorage() {
-      try {
-        const arr = Array.from(peopleMap.values());
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(arr));
-      } catch (e) {}
-    }
-
-    function loadFromLocalStorage() {
-      try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        if (!raw) return;
-        const arr = JSON.parse(raw);
-        if (Array.isArray(arr) && arr.length > 0) {
-          arr.forEach(p => {
-            if (p && p.id) peopleMap.set(p.id, p);
-          });
-        }
-      } catch (e) {}
-    }
-
-    function clearBrowserEdits() {
-      if (!confirm("Clear browser-cached edits and reload strictly from your people/ folder?")) return;
-      localStorage.removeItem(STORAGE_KEY);
-      location.reload();
-    }
-
-    function getChildrenOf(parentId) {
-      const list = [];
-      peopleMap.forEach(p => {
-        if (p.parentId === parentId) list.push(p);
-      });
-      return list;
-    }
-
-    function selectPerson(id) {
-      if (!peopleMap.has(id)) return;
-      activePersonId = id;
-      const p = peopleMap.get(id);
-      if (p) {
-        loadScriptFromPeople(slugifyName(p.name));
-        getChildrenOf(id).forEach(c => loadScriptFromPeople(slugifyName(c.name)));
-      }
-      renderTree();
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-
-    function resetToRoot() {
-      if (peopleMap.has(ROOT_ID)) {
-        selectPerson(ROOT_ID);
-      } else if (peopleMap.size > 0) {
-        selectPerson(peopleMap.keys().next().value);
-      }
-    }
-
-    function jumpToSelected(val) {
-      if (val) selectPerson(val);
-    }
-
-    function refreshUI() {
-      const summary = document.getElementById("loadedSummary");
-      const countEl = document.getElementById("personCount");
-      const filesArr = Array.from(loadedFiles);
-      if (githubScanStatus) {
-        summary.textContent = githubScanStatus;
-      } else {
-        summary.textContent = filesArr.length > 0
-          ? "Loaded from people/: " + filesArr.slice(0, 6).join(", ") + (filesArr.length > 6 ? ` (+${filesArr.length - 6} more)` : "")
-          : "Waiting for people/ files (or use Load people/ Folder)...";
-      }
-      countEl.textContent = `${peopleMap.size} people loaded`;
-
-      const sel = document.getElementById("personSelect");
-      const currentVal = sel.value;
-      const sorted = Array.from(peopleMap.values()).sort((a, b) => a.name.localeCompare(b.name));
-      sel.innerHTML = '<option value="">Jump to any loaded person...</option>' +
-        sorted.map(p => `<option value="${escapeHtml(p.id)}">${escapeHtml(p.name)} (Gen ${escapeHtml(String(p.gen || "?"))})</option>`).join("");
-      if (currentVal && peopleMap.has(currentVal)) sel.value = currentVal;
-
-      if (!peopleMap.has(activePersonId) && peopleMap.size > 0) {
-        activePersonId = peopleMap.has(ROOT_ID) ? ROOT_ID : peopleMap.keys().next().value;
-      }
-      renderTree();
+        .replace(/^_+|_+$/g, "") || "unknown_person";
     }
 
     function escapeHtml(str) {
@@ -972,175 +815,420 @@
         .replace(/"/g, "&quot;");
     }
 
+    function updateStatus(msg) {
+      const pill = document.getElementById("statusPill");
+      if (pill) {
+        pill.textContent = msg || `${loadedFileCount} file(s) | ${peopleMap.size} people loaded`;
+      }
+      const dirtyLabel = document.getElementById("dirtyCountLabel");
+      if (dirtyLabel) {
+        dirtyLabel.textContent = String(dirtyParentIds.size);
+      }
+    }
+
+    function upsertPerson(rec, fromLocalEdit = false) {
+      if (!rec || !rec.id) return;
+      const existing = peopleMap.get(rec.id);
+      if (!existing) {
+        peopleMap.set(rec.id, { ...rec });
+      } else {
+        const merged = { ...existing };
+        for (const [k, v] of Object.entries(rec)) {
+          if (fromLocalEdit || (v !== undefined && v !== null && v !== "")) {
+            merged[k] = v;
+          }
+        }
+        peopleMap.set(rec.id, merged);
+      }
+    }
+
+    // Global loader hook called by every people/*.js file
+    window.registerFamilyUnit = function(sourceName, records) {
+      if (!Array.isArray(records)) return;
+      loadedFileCount++;
+      for (const r of records) {
+        upsertPerson(r, false);
+      }
+      applyLocalEdits();
+      refreshJumpDropdown();
+      renderTree();
+      updateStatus();
+    };
+
+    function saveLocalEdits() {
+      const allRecords = Array.from(peopleMap.values());
+      try {
+        localStorage.setItem(STORAGE_KEY_EDITS, JSON.stringify(allRecords));
+        localStorage.setItem(STORAGE_KEY_DIRTY, JSON.stringify(Array.from(dirtyParentIds)));
+      } catch (e) {
+        console.warn("Could not save edits to localStorage:", e);
+      }
+      updateStatus();
+    }
+
+    function applyLocalEdits() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_EDITS);
+        if (raw) {
+          const saved = JSON.parse(raw);
+          if (Array.isArray(saved)) {
+            for (const r of saved) {
+              upsertPerson(r, true);
+            }
+          }
+        }
+        const dirtyRaw = localStorage.getItem(STORAGE_KEY_DIRTY);
+        if (dirtyRaw) {
+          const arr = JSON.parse(dirtyRaw);
+          if (Array.isArray(arr)) {
+            arr.forEach(id => dirtyParentIds.add(id));
+          }
+        }
+      } catch (e) {
+        console.warn("Error restoring localStorage edits:", e);
+      }
+    }
+
+    function clearBrowserEdits() {
+      if (!confirm("Clear all local browser edits and reload fresh from people/ files?")) return;
+      localStorage.removeItem(STORAGE_KEY_EDITS);
+      localStorage.removeItem(STORAGE_KEY_DIRTY);
+      location.reload();
+    }
+
+    function loadScriptFile(srcPath) {
+      return new Promise((resolve) => {
+        if (loadedScripts.has(srcPath)) {
+          resolve(true);
+          return;
+        }
+        loadedScripts.add(srcPath);
+        const s = document.createElement("script");
+        s.src = srcPath;
+        s.onload = () => resolve(true);
+        s.onerror = () => resolve(false);
+        document.body.appendChild(s);
+      });
+    }
+
+    function detectGithubRepo() {
+      const host = window.location.hostname;
+      const pathParts = window.location.pathname.split("/").filter(Boolean);
+      if (host.endsWith(".github.io")) {
+        const owner = host.split(".")[0];
+        const repo = pathParts.length > 0 ? pathParts[0] : `${owner}.github.io`;
+        return { owner, repo };
+      }
+      return null;
+    }
+
+    async function initTree() {
+      applyLocalEdits();
+
+      const gh = detectGithubRepo();
+      if (gh) {
+        document.getElementById("ghOwner").value = gh.owner;
+        document.getElementById("ghRepo").value = gh.repo;
+        updateStatus(`Scanning GitHub (${gh.owner}/${gh.repo}/people) ...`);
+        try {
+          const apiUrl = `https://api.github.com/repos/${gh.owner}/${gh.repo}/contents/people`;
+          const resp = await fetch(apiUrl);
+          if (resp.ok) {
+            const items = await resp.json();
+            const jsFiles = items.filter(i => i.name && i.name.endsWith(".js"));
+            await Promise.all(jsFiles.map(f => loadScriptFile(`people/${encodeURIComponent(f.name)}`)));
+          }
+        } catch (err) {
+          console.warn("GitHub API scan fallback:", err);
+        }
+      }
+
+      // Always try loading starter root file from people/ if not yet present
+      if (!peopleMap.has(ROOT_ID)) {
+        await loadScriptFile("people/peter_dodge_of_stopworth.js");
+      }
+
+      // Auto-discover children files for loaded individuals when running locally
+      await autoDiscoverChildrenFiles(activePersonId);
+
+      if (!peopleMap.has(activePersonId) && peopleMap.size > 0) {
+        activePersonId = Array.from(peopleMap.keys())[0];
+      }
+
+      refreshJumpDropdown();
+      renderTree();
+      updateStatus();
+    }
+
+    async function autoDiscoverChildrenFiles(personId) {
+      const person = peopleMap.get(personId);
+      if (!person) return;
+      const pSlug = slugify(person.name);
+      await loadScriptFile(`people/${pSlug}.js`);
+
+      const kids = getChildrenOf(personId);
+      await Promise.all(kids.map(k => loadScriptFile(`people/${slugify(k.name)}.js`)));
+    }
+
+    function getChildrenOf(parentId) {
+      const list = [];
+      for (const p of peopleMap.values()) {
+        if (p.parentId === parentId) {
+          list.push(p);
+        }
+      }
+      return list;
+    }
+
+    async function selectPerson(id) {
+      if (!peopleMap.has(id)) return;
+      activePersonId = id;
+      await autoDiscoverChildrenFiles(id);
+      refreshJumpDropdown();
+      renderTree();
+      updateStatus();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function resetToRoot() {
+      if (peopleMap.has(ROOT_ID)) {
+        selectPerson(ROOT_ID);
+      } else if (peopleMap.size > 0) {
+        selectPerson(Array.from(peopleMap.keys())[0]);
+      }
+    }
+
+    function jumpToSelected(id) {
+      if (id) selectPerson(id);
+    }
+
+    function refreshJumpDropdown() {
+      const select = document.getElementById("jumpSelect");
+      const filterText = (document.getElementById("filterInput").value || "").trim().toLowerCase();
+      const sorted = Array.from(peopleMap.values()).sort((a, b) => {
+        const ga = Number(a.gen || 0);
+        const gb = Number(b.gen || 0);
+        if (ga !== gb) return ga - gb;
+        return (a.name || "").localeCompare(b.name || "");
+      });
+
+      const currentVal = select.value;
+      select.innerHTML = `<option value="">Jump to any loaded person (${sorted.length})...</option>`;
+      for (const p of sorted) {
+        const label = `[Gen ${p.gen ?? "?"}] ${p.name} (${p.birth || "?"} – ${p.death || "?"})`;
+        if (filterText && !label.toLowerCase().includes(filterText)) continue;
+        const opt = document.createElement("option");
+        opt.value = p.id;
+        opt.textContent = label;
+        if (p.id === activePersonId || p.id === currentVal) opt.selected = true;
+        select.appendChild(opt);
+      }
+    }
+
+    function buildBreadcrumbs(personId) {
+      const trail = [];
+      const visited = new Set();
+      let curr = peopleMap.get(personId);
+      while (curr && !visited.has(curr.id)) {
+        visited.add(curr.id);
+        trail.unshift(curr);
+        curr = curr.parentId ? peopleMap.get(curr.parentId) : null;
+      }
+      return trail;
+    }
+
     function renderTree() {
-      const stage = document.getElementById("treeStage");
-      const crumbsEl = document.getElementById("breadcrumbs");
+      const container = document.getElementById("treeContainer");
+      const crumbNav = document.getElementById("breadcrumbs");
 
       if (peopleMap.size === 0) {
-        crumbsEl.innerHTML = "";
-        stage.innerHTML = `
-          <div class="empty-children">
-            <h3 style="margin-top:0;">No people loaded yet</h3>
-            <p>Place your <code>.js</code> files inside the <strong><code>people/</code></strong> subfolder next to <code>index.html</code>, or click <strong>📁 Load people/ Folder</strong> above.</p>
+        crumbNav.innerHTML = "";
+        container.innerHTML = `
+          <div class="empty-kids">
+            <h3>No family files loaded yet</h3>
+            <p>Place your <code>people/*.js</code> files inside the <code>people/</code> folder or click <strong>📁 Load people/ Folder</strong> above.</p>
           </div>`;
         return;
       }
 
-      const active = peopleMap.get(activePersonId) || peopleMap.values().next().value;
+      const active = peopleMap.get(activePersonId) || Array.from(peopleMap.values())[0];
       activePersonId = active.id;
 
-      // Build lineage breadcrumbs
-      const chain = [];
-      let cursor = active;
-      const seen = new Set();
-      while (cursor && !seen.has(cursor.id)) {
-        seen.add(cursor.id);
-        chain.unshift(cursor);
-        cursor = cursor.parentId ? peopleMap.get(cursor.parentId) : null;
-      }
-
-      crumbsEl.innerHTML = chain.map((p, idx) => {
-        const isLast = idx === chain.length - 1;
-        return `<span class="crumb ${isLast ? "current" : ""}" onclick="${isLast ? "" : `selectPerson('${escapeHtml(p.id)}')`}">${escapeHtml(p.name)}</span>` +
-               (isLast ? "" : " <span>›</span> ");
+      // Render breadcrumbs
+      const trail = buildBreadcrumbs(active.id);
+      crumbNav.innerHTML = trail.map((item, idx) => {
+        if (idx === trail.length - 1) {
+          return `<span><strong>${escapeHtml(item.name)}</strong> (Gen ${item.gen ?? "?"})</span>`;
+        }
+        return `<span class="crumb" onclick="selectPerson('${escapeHtml(item.id)}')">${escapeHtml(item.name)}</span><span class="crumb-sep">›</span>`;
       }).join("");
 
-      // Parent card above active person
-      let parentHtml = "";
-      if (active.parentId && peopleMap.has(active.parentId)) {
-        const parent = peopleMap.get(active.parentId);
-        parentHtml = `
-          <div class="parent-wrapper">
+      const parent = active.parentId ? peopleMap.get(active.parentId) : null;
+      const children = getChildrenOf(active.id);
+
+      let html = "";
+
+      // Upward parent card
+      if (parent) {
+        html += `
+          <div class="parent-zone">
             <div class="parent-card" onclick="selectPerson('${escapeHtml(parent.id)}')" title="Click to move up to parent">
-              <div class="parent-label">▲ Parent (Click to move up)</div>
-              <div style="font-weight:700; font-size:1rem;">${escapeHtml(parent.name)}</div>
-              <div style="font-size:0.8rem; color:var(--text-muted);">Gen ${escapeHtml(String(parent.gen || "?"))} • ${escapeHtml(parent.birth)} – ${escapeHtml(parent.death)}</div>
+              <div class="role-label">▲ Parent (Gen ${parent.gen ?? "?"})</div>
+              <div class="p-name">${escapeHtml(parent.name)}</div>
+              <div class="p-dates">${escapeHtml(parent.birth || "Unknown")} – ${escapeHtml(parent.death || "Unknown")}</div>
             </div>
-            <div class="connector-v"></div>
+            <div class="v-stem"></div>
           </div>`;
       } else {
-        parentHtml = `
-          <div class="parent-wrapper" style="margin-bottom:12px;">
-            <button onclick="openPersonModal('addParent')" style="font-size:0.78rem;">+ Add Parent Above ${escapeHtml(active.name)}</button>
+        html += `
+          <div class="parent-zone">
+            <button onclick="openPersonModal('addParent')" style="font-size:0.78rem;">▲ + Add Parent Above ${escapeHtml(active.name)}</button>
+            <div class="v-stem"></div>
           </div>`;
       }
 
-      const statusClass = active.status === "Proposed" ? "status-proposed" : (active.status === "DNA Link" ? "status-dna" : "status-confirmed");
-      const sexLabel = active.sex === "M" ? "Male" : (active.sex === "F" ? "Female" : "Unknown");
-
-      const activeHtml = `
+      // Active focus card
+      html += `
         <div class="active-card">
           <div class="active-badges">
-            <span class="badge">Generation ${escapeHtml(String(active.gen || "?"))}</span>
-            <span class="badge">${sexLabel}</span>
-            <span class="badge ${statusClass}">${escapeHtml(active.status || "Confirmed")}</span>
+            <span class="badge">Generation ${active.gen ?? "?"}</span>
+            <span class="badge">${active.sex === "M" ? "Male" : active.sex === "F" ? "Female" : "Unknown"}</span>
+            ${active.status ? `<span class="badge">${escapeHtml(active.status)}</span>` : ""}
           </div>
           <h2>${escapeHtml(active.name)}</h2>
-          <div class="active-dates">Birth: ${escapeHtml(active.birth)} &nbsp;|&nbsp; Death: ${escapeHtml(active.death)}</div>
-          ${active.spouse ? `<div class="active-spouse">Spouse: <strong>${escapeHtml(active.spouse)}</strong></div>` : ""}
+          <div class="active-dates">Birth: <strong>${escapeHtml(active.birth || "Unknown")}</strong> &nbsp;|&nbsp; Death: <strong>${escapeHtml(active.death || "Unknown")}</strong></div>
+          ${active.spouse ? `<div class="active-spouse">Spouse(s): ${escapeHtml(active.spouse)}</div>` : ""}
           ${active.note ? `<div class="active-note">${escapeHtml(active.note)}</div>` : ""}
           <div class="active-actions">
-            <button onclick="openPersonModal('addChild')">+ Add Child</button>
+            <button onclick="openPersonModal('add')">+ Add Child</button>
             <button onclick="openPersonModal('edit')">✎ Edit Details</button>
-            <button onclick="exportActiveFamilyUnit()">⇩ Save people/${escapeHtml(slugifyName(active.name))}.js</button>
+            <button onclick="downloadActivePersonJs()">⇩ Save people/${escapeHtml(slugify(active.name))}.js</button>
+            <button onclick="openGithubModal()">⬆ Push to GitHub</button>
           </div>
         </div>`;
 
-      // Filter children
-      const filterTerm = (document.getElementById("filterInput").value || "").trim().toLowerCase();
-      let children = getChildrenOf(active.id);
-      if (filterTerm) {
-        children = children.filter(c =>
-          c.name.toLowerCase().includes(filterTerm) ||
-          (c.spouse && c.spouse.toLowerCase().includes(filterTerm)) ||
-          (c.note && c.note.toLowerCase().includes(filterTerm))
-        );
-      }
-
-      let childrenHtml = "";
+      // Children section
+      html += `<div class="children-connector"><div class="v-stem"></div>`;
       if (children.length > 0) {
-        const cards = children.map(child => {
-          const grandCount = getChildrenOf(child.id).length;
-          const cSexClass = child.sex === "M" ? "sex-M" : (child.sex === "F" ? "sex-F" : "sex-U");
-          const cSexText = child.sex === "M" ? "♂ Male" : (child.sex === "F" ? "♀ Female" : "• Unknown");
-          return `
-            <div class="child-card ${cSexClass}" onclick="selectPerson('${escapeHtml(child.id)}')">
+        html += `<div class="h-bar"></div>`;
+        html += `<div class="children-header">Children of ${escapeHtml(active.name)} (${children.length}) — Click any child to step down</div>`;
+        html += `<div class="children-grid">`;
+        for (const c of children) {
+          const grandkidsCount = getChildrenOf(c.id).length;
+          const sexClass = c.sex === "M" ? "sex-M" : c.sex === "F" ? "sex-F" : "";
+          html += `
+            <div class="child-card ${sexClass}" onclick="selectPerson('${escapeHtml(c.id)}')">
               <div>
                 <div class="child-top">
-                  <span class="sex-pill">${cSexText}</span>
-                  <span class="gen-pill">Gen ${escapeHtml(String(child.gen || "?"))}</span>
+                  <span class="c-badge">Gen ${c.gen ?? "?"}</span>
+                  <span class="c-badge">${c.sex === "M" ? "Son" : c.sex === "F" ? "Daughter" : "Child"}</span>
                 </div>
-                <div class="child-name">${escapeHtml(child.name)}</div>
-                <div class="child-dates">${escapeHtml(child.birth)} – ${escapeHtml(child.death)}</div>
-                ${child.spouse ? `<div class="child-spouse">m. ${escapeHtml(child.spouse)}</div>` : ""}
+                <div class="c-name">${escapeHtml(c.name)}</div>
+                <div class="c-dates">${escapeHtml(c.birth || "Unknown")} – ${escapeHtml(c.death || "Unknown")}</div>
+                ${c.spouse ? `<div class="c-spouse">m. ${escapeHtml(c.spouse)}</div>` : ""}
               </div>
-              <div class="child-footer">
-                <span>${grandCount > 0 ? `${grandCount} child${grandCount === 1 ? "" : "ren"}` : "View / Add children"}</span>
-                <span>Open →</span>
+              <div class="c-footer">
+                <span>${grandkidsCount > 0 ? `${grandkidsCount} child(ren) loaded` : "View / Add children"}</span>
+                <span>▼</span>
               </div>
             </div>`;
-        }).join("");
-
-        childrenHtml = `
-          <div class="children-section">
-            <div class="connector-v"></div>
-            <div class="children-header">Children of ${escapeHtml(active.name)} (${children.length})</div>
-            <div class="horizontal-bar"></div>
-            <div class="children-grid">${cards}</div>
-          </div>`;
+        }
+        html += `</div>`;
       } else {
-        childrenHtml = `
-          <div class="children-section">
-            <div class="connector-v"></div>
-            <div class="empty-children">
-              <div>No documented children loaded for <strong>${escapeHtml(active.name)}</strong> yet.</div>
-              <div style="margin-top:10px;">
-                <button class="primary" onclick="openPersonModal('addChild')">+ Add First Child</button>
-              </div>
-            </div>
+        html += `
+          <div class="empty-kids">
+            <p>No children recorded yet for <strong>${escapeHtml(active.name)}</strong>.</p>
+            <button class="btn-green" onclick="openPersonModal('add')">+ Add First Child</button>
           </div>`;
       }
+      html += `</div>`;
 
-      stage.innerHTML = parentHtml + activeHtml + childrenHtml;
+      container.innerHTML = html;
     }
 
-    // Modal handling
+    // Handle local file/folder input
+    function handleFileUpload(event) {
+      const files = Array.from(event.target.files || []);
+      if (!files.length) return;
+      files.forEach(file => {
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          const text = e.target.result;
+          if (file.name.endsWith(".json")) {
+            try {
+              const arr = JSON.parse(text);
+              if (Array.isArray(arr)) {
+                loadedFileCount++;
+                arr.forEach(r => upsertPerson(r, false));
+                refreshJumpDropdown();
+                renderTree();
+                updateStatus();
+              }
+            } catch (err) {
+              console.error("Invalid JSON file:", file.name, err);
+            }
+          } else if (file.name.endsWith(".js")) {
+            try {
+              const fn = new Function("registerFamilyUnit", text);
+              fn(window.registerFamilyUnit);
+            } catch (err) {
+              console.error("Error executing JS file:", file.name, err);
+            }
+          }
+        };
+        reader.readAsText(file);
+      });
+      event.target.value = "";
+    }
+
+    // Add / Edit Person Modal Logic
     function openPersonModal(mode) {
-      const active = peopleMap.get(activePersonId);
       const modal = document.getElementById("personModalBackdrop");
       const title = document.getElementById("personModalTitle");
-      const delBtn = document.getElementById("deletePersonBtn");
+      const deleteBtn = document.getElementById("deletePersonBtn");
+      const active = peopleMap.get(activePersonId);
 
       document.getElementById("formMode").value = mode;
-      document.getElementById("personForm").reset();
 
       if (mode === "edit" && active) {
-        title.textContent = "Edit " + active.name;
-        document.getElementById("formOriginalId").value = active.id;
-        document.getElementById("fName").value = active.name;
+        title.textContent = `Edit ${active.name}`;
+        document.getElementById("formPersonId").value = active.id;
+        document.getElementById("fName").value = active.name || "";
         document.getElementById("fSex").value = active.sex || "M";
-        document.getElementById("fGen").value = active.gen !== undefined ? active.gen : "";
+        document.getElementById("fGen").value = active.gen ?? 1;
         document.getElementById("fBirth").value = active.birth || "";
         document.getElementById("fDeath").value = active.death || "";
         document.getElementById("fSpouse").value = active.spouse || "";
         document.getElementById("fStatus").value = active.status || "Confirmed";
         document.getElementById("fParentId").value = active.parentId || "";
         document.getElementById("fNote").value = active.note || "";
-        delBtn.style.display = "inline-flex";
+        deleteBtn.style.display = active.id === ROOT_ID ? "none" : "inline-flex";
       } else if (mode === "addParent" && active) {
-        title.textContent = "Add Parent Above " + active.name;
-        document.getElementById("formOriginalId").value = "";
-        const nextGen = active.gen !== "" && !isNaN(Number(active.gen)) ? Number(active.gen) - 1 : "";
-        document.getElementById("fGen").value = nextGen;
+        title.textContent = `Add Parent Above ${active.name}`;
+        document.getElementById("formPersonId").value = "";
+        document.getElementById("fName").value = "";
+        document.getElementById("fSex").value = "M";
+        document.getElementById("fGen").value = Number(active.gen || 1) - 1;
+        document.getElementById("fBirth").value = "";
+        document.getElementById("fDeath").value = "";
+        document.getElementById("fSpouse").value = "";
+        document.getElementById("fStatus").value = "Confirmed";
         document.getElementById("fParentId").value = "";
-        delBtn.style.display = "none";
+        document.getElementById("fNote").value = "";
+        deleteBtn.style.display = "none";
       } else {
-        title.textContent = active ? "Add Child to " + active.name : "Add Person";
-        document.getElementById("formOriginalId").value = "";
-        const nextGen = active && active.gen !== "" && !isNaN(Number(active.gen)) ? Number(active.gen) + 1 : "";
-        document.getElementById("fGen").value = nextGen;
+        title.textContent = active ? `Add Child to ${active.name}` : "Add Person";
+        document.getElementById("formPersonId").value = "";
+        document.getElementById("fName").value = "";
+        document.getElementById("fSex").value = "M";
+        document.getElementById("fGen").value = active ? Number(active.gen || 1) + 1 : 1;
+        document.getElementById("fBirth").value = "";
+        document.getElementById("fDeath").value = "";
+        document.getElementById("fSpouse").value = "";
+        document.getElementById("fStatus").value = "Confirmed";
         document.getElementById("fParentId").value = active ? active.id : "";
-        delBtn.style.display = "none";
+        document.getElementById("fNote").value = "";
+        deleteBtn.style.display = "none";
       }
 
       modal.classList.add("open");
@@ -1150,61 +1238,71 @@
       document.getElementById("personModalBackdrop").classList.remove("open");
     }
 
-    function savePersonForm(e) {
-      e.preventDefault();
+    function savePersonForm(event) {
+      event.preventDefault();
       const mode = document.getElementById("formMode").value;
-      const origId = document.getElementById("formOriginalId").value;
       const name = document.getElementById("fName").value.trim();
       if (!name) return;
 
-      const genRaw = document.getElementById("fGen").value.trim();
-      const genVal = genRaw !== "" && !isNaN(Number(genRaw)) ? Number(genRaw) : genRaw;
-      const id = (mode === "edit" && origId) ? origId : ("custom_" + slugifyName(name) + "_" + Date.now().toString(36));
+      const gen = Number(document.getElementById("fGen").value || 1);
+      const sex = document.getElementById("fSex").value;
+      const birth = document.getElementById("fBirth").value.trim() || "Unknown";
+      const death = document.getElementById("fDeath").value.trim() || "Unknown";
+      const spouse = document.getElementById("fSpouse").value.trim();
+      const status = document.getElementById("fStatus").value;
+      const parentId = document.getElementById("fParentId").value.trim();
+      const note = document.getElementById("fNote").value.trim();
 
-      const record = {
-        id,
-        name,
-        sex: document.getElementById("fSex").value,
-        birth: document.getElementById("fBirth").value.trim() || "Unknown",
-        death: document.getElementById("fDeath").value.trim() || "Unknown",
-        gen: genVal,
-        parentId: document.getElementById("fParentId").value.trim() || null,
-        spouse: document.getElementById("fSpouse").value.trim(),
-        status: document.getElementById("fStatus").value,
-        note: document.getElementById("fNote").value.trim()
-      };
+      let id = document.getElementById("formPersonId").value;
+      if (!id) {
+        const base = `g${gen}_${slugify(name)}`;
+        id = base;
+        let counter = 2;
+        while (peopleMap.has(id)) {
+          id = `${base}_${counter++}`;
+        }
+      }
 
+      const record = { id, name, sex, birth, death, gen, parentId, spouse, status, note };
       peopleMap.set(id, record);
 
-      if (mode === "addParent" && peopleMap.has(activePersonId)) {
+      if (mode === "addParent" && activePersonId && peopleMap.has(activePersonId)) {
         const child = peopleMap.get(activePersonId);
         child.parentId = id;
         peopleMap.set(child.id, child);
+        dirtyParentIds.add(id);
+        dirtyParentIds.add(child.id);
         activePersonId = id;
-      }
-
-      saveToLocalStorage();
-      closePersonModal();
-      refreshUI();
-    }
-
-    function deleteCurrentPerson() {
-      const id = document.getElementById("formOriginalId").value;
-      if (!id || !peopleMap.has(id)) return;
-      const target = peopleMap.get(id);
-      if (!confirm(`Delete ${target.name} from your browser tree?`)) return;
-      const fallbackParent = target.parentId;
-      peopleMap.delete(id);
-      saveToLocalStorage();
-      closePersonModal();
-      if (fallbackParent && peopleMap.has(fallbackParent)) {
-        activePersonId = fallbackParent;
+      } else if (mode === "edit") {
+        dirtyParentIds.add(id);
+        if (parentId) dirtyParentIds.add(parentId);
       } else {
-        resetToRoot();
+        if (parentId) dirtyParentIds.add(parentId);
+        dirtyParentIds.add(id);
       }
-      refreshUI();
+
+      saveLocalEdits();
+      refreshJumpDropdown();
+      renderTree();
+      closePersonModal();
     }
 
+    function deleteActivePerson() {
+      const active = peopleMap.get(activePersonId);
+      if (!active || active.id === ROOT_ID) return;
+      if (!confirm(`Delete ${active.name} from your browser view?`)) return;
+      const fallbackId = active.parentId && peopleMap.has(active.parentId) ? active.parentId : ROOT_ID;
+      if (active.parentId) dirtyParentIds.add(active.parentId);
+      peopleMap.delete(active.id);
+      dirtyParentIds.delete(active.id);
+      activePersonId = fallbackId;
+      saveLocalEdits();
+      refreshJumpDropdown();
+      renderTree();
+      closePersonModal();
+    }
+
+    // Export Functions
     function openExportModal() {
       document.getElementById("exportModalBackdrop").classList.add("open");
     }
@@ -1213,8 +1311,18 @@
       document.getElementById("exportModalBackdrop").classList.remove("open");
     }
 
-    function triggerDownload(filename, content, mime) {
-      const blob = new Blob([content], { type: mime });
+    function buildFamilyUnitPayload(personId) {
+      const person = peopleMap.get(personId);
+      if (!person) return null;
+      const kids = getChildrenOf(personId);
+      const fname = `${slugify(person.name)}.js`;
+      const records = [person, ...kids];
+      const content = `registerFamilyUnit("${fname}", ${JSON.stringify(records, null, 2)});\n`;
+      return { fname, content, person, kids };
+    }
+
+    function triggerDownload(filename, textContent) {
+      const blob = new Blob([textContent], { type: "application/javascript;charset=utf-8" });
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
@@ -1225,68 +1333,226 @@
       URL.revokeObjectURL(url);
     }
 
-    function exportActiveFamilyUnit() {
+    function downloadActivePersonJs() {
+      const unit = buildFamilyUnitPayload(activePersonId);
+      if (!unit) return;
+      triggerDownload(unit.fname, unit.content);
+    }
+
+    function downloadFullBackupJson() {
+      const all = Array.from(peopleMap.values());
+      triggerDownload("peter_dodge_tree_backup.json", JSON.stringify(all, null, 2));
+    }
+
+    // GitHub Direct Commit Functions
+    function loadGithubConfig() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_GH);
+        if (!raw) return;
+        const cfg = JSON.parse(raw);
+        if (cfg.owner) document.getElementById("ghOwner").value = cfg.owner;
+        if (cfg.repo) document.getElementById("ghRepo").value = cfg.repo;
+        if (cfg.branch) document.getElementById("ghBranch").value = cfg.branch;
+        if (cfg.folder) document.getElementById("ghFolder").value = cfg.folder;
+        if (cfg.token) document.getElementById("ghToken").value = cfg.token;
+      } catch (e) {}
+    }
+
+    function saveGithubConfig() {
+      const remember = document.getElementById("ghRememberToken").checked;
+      const cfg = {
+        owner: document.getElementById("ghOwner").value.trim(),
+        repo: document.getElementById("ghRepo").value.trim(),
+        branch: document.getElementById("ghBranch").value.trim() || "main",
+        folder: document.getElementById("ghFolder").value.trim() || "people",
+        token: remember ? document.getElementById("ghToken").value.trim() : ""
+      };
+      localStorage.setItem(STORAGE_KEY_GH, JSON.stringify(cfg));
+      return cfg;
+    }
+
+    function forgetGithubToken() {
+      document.getElementById("ghToken").value = "";
+      localStorage.removeItem(STORAGE_KEY_GH);
+      appendGhLog("Saved GitHub token cleared from browser.");
+    }
+
+    function openGithubModal() {
+      loadGithubConfig();
       const active = peopleMap.get(activePersonId);
-      if (!active) return;
-      const fname = slugifyName(active.name) + ".js";
-      const unit = [active, ...getChildrenOf(active.id)];
-      const code = `registerFamilyUnit(${JSON.stringify(fname)}, ${JSON.stringify(unit, null, 2)});\n`;
-      triggerDownload(fname, code, "application/javascript");
+      const activeBtn = document.getElementById("ghPushActiveBtn");
+      if (active && activeBtn) {
+        activeBtn.textContent = `⬆ Push Active Person File (people/${slugify(active.name)}.js)`;
+      }
+      document.getElementById("dirtyCountLabel").textContent = String(dirtyParentIds.size);
+      document.getElementById("githubModalBackdrop").classList.add("open");
     }
 
-    function exportAllJson() {
-      const arr = Array.from(peopleMap.values());
-      triggerDownload("peter_dodge_tree_backup.json", JSON.stringify(arr, null, 2), "application/json");
+    function closeGithubModal() {
+      document.getElementById("githubModalBackdrop").classList.remove("open");
     }
 
-    // File and Folder pickers
-    function handleFileList(fileList) {
-      const files = Array.from(fileList || []).filter(f => f.name.endsWith(".js") || f.name.endsWith(".json"));
-      files.forEach(file => {
-        const reader = new FileReader();
-        reader.onload = ev => {
-          const text = ev.target.result;
-          if (file.name.endsWith(".json")) {
-            try {
-              const parsed = JSON.parse(text);
-              registerFamilyUnit(file.name, parsed);
-            } catch (e) {}
-          } else {
-            try {
-              const fn = new Function("registerFamilyUnit", text);
-              fn((unitName, recs) => registerFamilyUnit(file.name, recs));
-            } catch (e) {}
-          }
-        };
-        reader.readAsText(file);
+    function appendGhLog(msg) {
+      const box = document.getElementById("ghLog");
+      box.classList.add("visible");
+      box.textContent += msg + "\n";
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function clearGhLog() {
+      const box = document.getElementById("ghLog");
+      box.textContent = "";
+      box.classList.remove("visible");
+    }
+
+    function utf8ToBase64(str) {
+      const bytes = new TextEncoder().encode(str);
+      let binary = "";
+      for (let i = 0; i < bytes.length; i++) {
+        binary += String.fromCharCode(bytes[i]);
+      }
+      return btoa(binary);
+    }
+
+    async function commitFileToGithub(cfg, filename, fileContent, commitMessage) {
+      const cleanFolder = cfg.folder.replace(/^\/+|\/+$/g, "");
+      const filePath = cleanFolder ? `${cleanFolder}/${filename}` : filename;
+      const apiUrl = `https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/contents/${filePath}`;
+
+      const headers = {
+        "Authorization": `Bearer ${cfg.token}`,
+        "Accept": "application/vnd.github+json",
+        "Content-Type": "application/json"
+      };
+
+      // Step 1: Check if file already exists to retrieve its current blob SHA
+      let existingSha = null;
+      const getResp = await fetch(`${apiUrl}?ref=${encodeURIComponent(cfg.branch)}`, { headers });
+      if (getResp.ok) {
+        const existingData = await getResp.json();
+        existingSha = existingData.sha || null;
+      } else if (getResp.status !== 404) {
+        const errBody = await getResp.text();
+        throw new Error(`HTTP ${getResp.status} checking ${filePath}: ${errBody}`);
+      }
+
+      // Step 2: Create or update the file via PUT
+      const body = {
+        message: commitMessage,
+        content: utf8ToBase64(fileContent),
+        branch: cfg.branch
+      };
+      if (existingSha) {
+        body.sha = existingSha;
+      }
+
+      const putResp = await fetch(apiUrl, {
+        method: "PUT",
+        headers,
+        body: JSON.stringify(body)
       });
+
+      if (!putResp.ok) {
+        const errBody = await putResp.text();
+        throw new Error(`HTTP ${putResp.status} uploading ${filePath}: ${errBody}`);
+      }
+
+      return await putResp.json();
     }
 
-    document.getElementById("folderInput").addEventListener("change", e => handleFileList(e.target.files));
-    document.getElementById("filesInput").addEventListener("change", e => handleFileList(e.target.files));
+    async function pushActiveToGithub() {
+      clearGhLog();
+      const cfg = saveGithubConfig();
+      if (!cfg.owner || !cfg.repo || !cfg.token) {
+        appendGhLog("❌ Please fill in GitHub Username, Repository Name, and Personal Access Token.");
+        return;
+      }
 
-    // Initial boot: load cached browser edits, scan GitHub Pages people/ dir if hosted, and load starter seeds
-    loadFromLocalStorage();
-    const initialSeeds = [
-      "peter_dodge_of_stopworth",
-      "george_dodge",
-      "ralph_dodge",
-      "robert_dodge_of_stockport",
-      "john_dodge_of_stockport",
-      "john_dodge_of_rotham",
-      "thomas_dodge_of_somerset",
-      "john_dodge_of_east_coker",
-      "john_dodge_of_middle_chinnock",
-      "tristram_dodge_sr",
-      "richard_dodge",
-      "william_dodge",
-      "michael_dodge",
-      "margaret_dodge",
-      "john_rathbone_jr"
-    ];
-    initialSeeds.forEach(loadScriptFromPeople);
-    autoLoadFromGitHubPages();
-    refreshUI();
+      const unit = buildFamilyUnitPayload(activePersonId);
+      if (!unit) return;
+
+      appendGhLog(`Uploading ${cfg.folder}/${unit.fname} to ${cfg.owner}/${cfg.repo} (${cfg.branch})...`);
+      try {
+        await commitFileToGithub(
+          cfg,
+          unit.fname,
+          unit.content,
+          `Update family unit: ${unit.person.name} (${unit.fname})`
+        );
+        dirtyParentIds.delete(activePersonId);
+        saveLocalEdits();
+        appendGhLog(`✅ Committed ${cfg.folder}/${unit.fname} successfully!`);
+        appendGhLog(`Note: GitHub Pages usually rebuilds within ~30 seconds.`);
+      } catch (err) {
+        appendGhLog(`❌ Failed: ${err.message}`);
+      }
+    }
+
+    async function pushAllModifiedToGithub() {
+      clearGhLog();
+      const cfg = saveGithubConfig();
+      if (!cfg.owner || !cfg.repo || !cfg.token) {
+        appendGhLog("❌ Please fill in GitHub Username, Repository Name, and Personal Access Token.");
+        return;
+      }
+
+      const idsToPush = Array.from(dirtyParentIds).filter(id => peopleMap.has(id));
+      if (idsToPush.length === 0) {
+        appendGhLog("No unsaved browser edits queued. Use 'Push Active Person File' to push the current card.");
+        return;
+      }
+
+      appendGhLog(`Pushing ${idsToPush.length} modified family-unit file(s)...`);
+      let successCount = 0;
+
+      for (const pid of idsToPush) {
+        const unit = buildFamilyUnitPayload(pid);
+        if (!unit) continue;
+        try {
+          appendGhLog(`• Committing ${cfg.folder}/${unit.fname}...`);
+          await commitFileToGithub(
+            cfg,
+            unit.fname,
+            unit.content,
+            `Update family unit: ${unit.person.name} (${unit.fname})`
+          );
+          dirtyParentIds.delete(pid);
+          successCount++;
+          appendGhLog(`  ✅ Saved ${unit.fname}`);
+        } catch (err) {
+          appendGhLog(`  ❌ Error on ${unit.fname}: ${err.message}`);
+        }
+      }
+
+      saveLocalEdits();
+      appendGhLog(`\nDone! ${successCount}/${idsToPush.length} file(s) committed to GitHub.`);
+    }
+
+    // Theme & Header Collapse Persistence
+    function toggleTheme() {
+      const isDark = document.body.classList.toggle("dark");
+      document.getElementById("themeBtn").textContent = isDark ? "☀️ Light Mode" : "🌙 Dark Mode";
+      localStorage.setItem(STORAGE_KEY_THEME, isDark ? "dark" : "light");
+    }
+
+    function toggleHeader() {
+      const collapsed = document.body.classList.toggle("header-collapsed");
+      document.getElementById("collapseBtn").textContent = collapsed ? "▼ Expand" : "▲ Collapse";
+      localStorage.setItem(STORAGE_KEY_COLLAPSE, collapsed ? "1" : "0");
+    }
+
+    (function restoreUiPrefs() {
+      if (localStorage.getItem(STORAGE_KEY_THEME) === "dark") {
+        document.body.classList.add("dark");
+        document.getElementById("themeBtn").textContent = "☀️ Light Mode";
+      }
+      if (localStorage.getItem(STORAGE_KEY_COLLAPSE) === "1") {
+        document.body.classList.add("header-collapsed");
+        document.getElementById("collapseBtn").textContent = "▼ Expand";
+      }
+    })();
+
+    initTree();
   </script>
 </body>
 </html>
