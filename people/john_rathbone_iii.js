@@ -1,0 +1,122 @@
+registerFamilyUnit("john_rathbone_iii.js", [
+  {
+    "id": "g13_rath_john_iii",
+    "name": "John Rathbone III",
+    "sex": "M",
+    "birth": "Dec 23, 1693",
+    "death": "1752",
+    "gen": 13,
+    "parentId": "g3_rath_john",
+    "spouse": "Patience Fish / Alice",
+    "status": "Confirmed",
+    "note": "Inherited Block Island homestead in 1723 and later settled at Escoheag Hill in Exeter, Rhode Island."
+  },
+  {
+    "id": "g14_rath_joshua_1721",
+    "name": "Joshua Rathbone",
+    "sex": "M",
+    "birth": "aft. 1720",
+    "death": "bef. 1741",
+    "gen": 14,
+    "parentId": "g13_rath_john_iii",
+    "spouse": "Unmarried",
+    "status": "Confirmed",
+    "note": "Son of John Rathbone III & Patience Fish; died young."
+  },
+  {
+    "id": "g14_rath_john_iv_exeter",
+    "name": "John Rathbone IV",
+    "sex": "M",
+    "birth": "1722",
+    "death": "bef. Jun 4, 1810",
+    "gen": 14,
+    "parentId": "g13_rath_john_iii",
+    "spouse": "Olive Perkins / Elizabeth Lawton",
+    "status": "Confirmed",
+    "note": "Resided in Exeter, Washington County, Rhode Island."
+  },
+  {
+    "id": "g14_rath_patience_reynolds",
+    "name": "Patience Rathbone (Reynolds)",
+    "sex": "F",
+    "birth": "1725",
+    "death": "1750",
+    "gen": 14,
+    "parentId": "g13_rath_john_iii",
+    "spouse": "Elisha Reynolds",
+    "status": "Confirmed",
+    "note": "Born in Exeter; resided in West Greenwich, Kent County, Rhode Island."
+  },
+  {
+    "id": "g14_rath_daniel_exeter",
+    "name": "Daniel Rathbone",
+    "sex": "M",
+    "birth": "1731",
+    "death": "1758",
+    "gen": 14,
+    "parentId": "g13_rath_john_iii",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Born in Exeter, Washington County, Rhode Island."
+  },
+  {
+    "id": "g14_rath_jonathan_exeter",
+    "name": "Jonathan Rathbone",
+    "sex": "M",
+    "birth": "Oct 1, 1734",
+    "death": "1800",
+    "gen": 14,
+    "parentId": "g13_rath_john_iii",
+    "spouse": "Susannah Barber",
+    "status": "Confirmed",
+    "note": "Born in Exeter, Rhode Island; later settled in Tyringham, Berkshire County, Massachusetts."
+  },
+  {
+    "id": "g14_rath_gideon",
+    "name": "Gideon Rathbone",
+    "sex": "M",
+    "birth": "1735",
+    "death": "bef. 1820",
+    "gen": 14,
+    "parentId": "g13_rath_john_iii",
+    "spouse": "Ann Nichols / Joan Austin",
+    "status": "Confirmed",
+    "note": "Born at Escoheag Hill in Exeter, Rhode Island; later removed to Chenango County, New York."
+  },
+  {
+    "id": "g14_rath_anna_exeter",
+    "name": "Anna Rathbone",
+    "sex": "F",
+    "birth": "1737",
+    "death": "1815",
+    "gen": 14,
+    "parentId": "g13_rath_john_iii",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Born in Exeter, Washington County, Rhode Island."
+  },
+  {
+    "id": "g14_rath_edmund",
+    "name": "Edmund Rathbone",
+    "sex": "M",
+    "birth": "Dec 8, 1737",
+    "death": "1801",
+    "gen": 14,
+    "parentId": "g13_rath_john_iii",
+    "spouse": "Mercy Carpenter",
+    "status": "Confirmed",
+    "note": "Born in Exeter, Washington County, Rhode Island."
+  },
+  {
+    "id": "g14_rath_joshua_1741",
+    "name": "Joshua Rathbone",
+    "sex": "M",
+    "birth": "1741",
+    "death": "1827",
+    "gen": 14,
+    "parentId": "g13_rath_john_iii",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Youngest son of John Rathbone III & Alice."
+  }
+]);

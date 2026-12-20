@@ -1,0 +1,110 @@
+registerFamilyUnit("samuel_rathbone_colchester.js", [
+  {
+    "id": "g15_rath_samuel_colchester",
+    "name": "Samuel Rathbone",
+    "sex": "M",
+    "birth": "Sep 12, 1758",
+    "death": "Feb 18, 1831",
+    "gen": 15,
+    "parentId": "g14_rath_deacon_joshua",
+    "spouse": "Lydia Sparhawk",
+    "status": "Confirmed",
+    "note": "Born in Colchester, Connecticut; married Lydia Sparhawk on Mar 1, 1785; father of Albany Mayor Jared Lewis Rathbone."
+  },
+  {
+    "id": "g16_rath_samuel_b_1786",
+    "name": "Samuel B. Rathbone",
+    "sex": "M",
+    "birth": "1786",
+    "death": "1787",
+    "gen": 16,
+    "parentId": "g15_rath_samuel_colchester",
+    "spouse": "Unmarried",
+    "status": "Confirmed",
+    "note": "Died in infancy."
+  },
+  {
+    "id": "g16_rath_valentine_wightman_1788",
+    "name": "Valentine Wightman Rathbone",
+    "sex": "M",
+    "birth": "1788",
+    "death": "1833",
+    "gen": 16,
+    "parentId": "g15_rath_samuel_colchester",
+    "spouse": "Nancy",
+    "status": "Confirmed",
+    "note": "Wholesale grocer in Albany and Rochester, New York."
+  },
+  {
+    "id": "g16_rath_jared_lewis",
+    "name": "Jared Lewis Rathbone",
+    "sex": "M",
+    "birth": "Aug 2, 1791",
+    "death": "May 13, 1845",
+    "gen": 16,
+    "parentId": "g15_rath_samuel_colchester",
+    "spouse": "Pauline Noyes Pinney",
+    "status": "Confirmed",
+    "note": "Wealthy Albany merchant and Mayor of Albany, New York (1839\u20131841); father of Major Henry Reed Rathbone."
+  },
+  {
+    "id": "g16_rath_lydia_reed",
+    "name": "Lydia B. Rathbone (Reed)",
+    "sex": "F",
+    "birth": "1794",
+    "death": "1873",
+    "gen": 16,
+    "parentId": "g15_rath_samuel_colchester",
+    "spouse": "William Reed",
+    "status": "Confirmed",
+    "note": "Married William Reed."
+  },
+  {
+    "id": "g16_rath_samuel_jr_1796",
+    "name": "Samuel Rathbone Jr.",
+    "sex": "M",
+    "birth": "1796",
+    "death": "1818",
+    "gen": 16,
+    "parentId": "g15_rath_samuel_colchester",
+    "spouse": "Unmarried",
+    "status": "Confirmed",
+    "note": "Died unmarried at age 22."
+  },
+  {
+    "id": "g16_rath_sabrina_ransom",
+    "name": "Sabrina Lewis Rathbone (Ransom)",
+    "sex": "F",
+    "birth": "1799",
+    "death": "1885",
+    "gen": 16,
+    "parentId": "g15_rath_samuel_colchester",
+    "spouse": "Ransom",
+    "status": "Confirmed",
+    "note": "Daughter of Samuel Rathbone & Lydia Sparhawk."
+  },
+  {
+    "id": "g16_rath_anna_jewett",
+    "name": "Anna Rathbone (Jewett)",
+    "sex": "F",
+    "birth": "1803",
+    "death": "1865",
+    "gen": 16,
+    "parentId": "g15_rath_samuel_colchester",
+    "spouse": "Jewett",
+    "status": "Confirmed",
+    "note": "Daughter of Samuel Rathbone & Lydia Sparhawk."
+  },
+  {
+    "id": "g16_rath_joel",
+    "name": "Joel Rathbone",
+    "sex": "M",
+    "birth": "1806",
+    "death": "1863",
+    "gen": 16,
+    "parentId": "g15_rath_samuel_colchester",
+    "spouse": "Emeline Munn",
+    "status": "Confirmed",
+    "note": "Prominent Albany stove manufacturer and philanthropist (Rathbone, Sard & Co.)."
+  }
+]);

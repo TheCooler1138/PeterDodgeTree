@@ -1,0 +1,110 @@
+registerFamilyUnit("margaret_dodge.js", [
+  {
+    "id": "g2_margaret",
+    "name": "Margaret Dodge (Rathbone)",
+    "sex": "F",
+    "birth": "c. 1635",
+    "death": "aft. 1702",
+    "gen": 11,
+    "parentId": "g1_tristram",
+    "spouse": "John Rathbone Sr.",
+    "status": "Confirmed",
+    "note": "Daughter of Tristram Dodge Sr.; married Block Island founder John Rathbone Sr."
+  },
+  {
+    "id": "g3_john_rathbone_jr",
+    "name": "John Rathbone Jr.",
+    "sex": "M",
+    "birth": "c. 1658",
+    "death": "1723",
+    "gen": 12,
+    "parentId": "g2_margaret",
+    "spouse": "Ann Dodge / Margaret",
+    "status": "Confirmed",
+    "note": "Son of John Rathbone Sr. & Margaret Dodge."
+  },
+  {
+    "id": "g3_thomas_rathbone",
+    "name": "Thomas Rathbone",
+    "sex": "M",
+    "birth": "1657",
+    "death": "Dec 26, 1733",
+    "gen": 12,
+    "parentId": "g2_margaret",
+    "spouse": "Mary Dickens",
+    "status": "Confirmed",
+    "note": "Son of John Rathbone Sr. & Margaret Dodge; lived on Block Island."
+  },
+  {
+    "id": "g3_william_rathbone",
+    "name": "William Rathbone",
+    "sex": "M",
+    "birth": "c. 1661",
+    "death": "1727",
+    "gen": 12,
+    "parentId": "g2_margaret",
+    "spouse": "Sarah",
+    "status": "Confirmed",
+    "note": "Son of John Rathbone Sr. & Margaret Dodge."
+  },
+  {
+    "id": "g3_joseph_rathbone",
+    "name": "Joseph Rathbone",
+    "sex": "M",
+    "birth": "c. 1670",
+    "death": "1749",
+    "gen": 12,
+    "parentId": "g2_margaret",
+    "spouse": "Mary Mosher",
+    "status": "Confirmed",
+    "note": "Son of John Rathbone Sr. & Margaret Dodge; settled in Exeter, Rhode Island."
+  },
+  {
+    "id": "g3_samuel_rathbone",
+    "name": "Samuel Rathbone",
+    "sex": "M",
+    "birth": "Aug 3, 1672",
+    "death": "Jan 24, 1757",
+    "gen": 12,
+    "parentId": "g2_margaret",
+    "spouse": "Patience Coggeshall",
+    "status": "Confirmed",
+    "note": "Son of John Rathbone Sr. & Margaret Dodge; resided on Block Island."
+  },
+  {
+    "id": "g3_sarah_rathbone",
+    "name": "Sarah Rathbone (George / Ball)",
+    "sex": "F",
+    "birth": "Jun 10, 1659",
+    "death": "1718",
+    "gen": 12,
+    "parentId": "g2_margaret",
+    "spouse": "Samuel George / John Ball",
+    "status": "Confirmed",
+    "note": "Daughter of John Rathbone Sr. & Margaret Dodge."
+  },
+  {
+    "id": "g3_margaret_rathbone",
+    "name": "Margaret Rathbone (Mitchell)",
+    "sex": "F",
+    "birth": "c. 1663",
+    "death": "Unknown",
+    "gen": 12,
+    "parentId": "g2_margaret",
+    "spouse": "Thomas Mitchell",
+    "status": "Confirmed",
+    "note": "Daughter of John Rathbone Sr. & Margaret Dodge."
+  },
+  {
+    "id": "g3_elizabeth_rathbone",
+    "name": "Elizabeth Rathbone (Sands)",
+    "sex": "F",
+    "birth": "c. 1668",
+    "death": "Unknown",
+    "gen": 12,
+    "parentId": "g2_margaret",
+    "spouse": "Capt. John Sands",
+    "status": "Confirmed",
+    "note": "Daughter of John Rathbone Sr. & Margaret Dodge; moved to Sands Point, Long Island."
+  }
+]);

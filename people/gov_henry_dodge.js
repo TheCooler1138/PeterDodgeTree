@@ -1,0 +1,110 @@
+registerFamilyUnit("gov_henry_dodge.js", [
+  {
+    "id": "g6_gov_henry_dodge",
+    "name": "Gov. Henry Dodge",
+    "sex": "M",
+    "birth": "Oct 12, 1782",
+    "death": "Jun 19, 1867",
+    "gen": 15,
+    "parentId": "g5_israel_dodge",
+    "spouse": "Christina McDonald",
+    "status": "Confirmed",
+    "note": "First Territorial Governor of Wisconsin and U.S. Senator; father of U.S. Senator Augustus Caesar Dodge."
+  },
+  {
+    "id": "g7_israel_henry_dodge",
+    "name": "Israel Dodge",
+    "sex": "M",
+    "birth": "1802",
+    "death": "1804",
+    "gen": 16,
+    "parentId": "g6_gov_henry_dodge",
+    "spouse": "Unmarried",
+    "status": "Confirmed",
+    "note": "Eldest child of Henry Dodge & Christina McDonald; died in childhood."
+  },
+  {
+    "id": "g7_louisa_dodge",
+    "name": "Louisa Dodge",
+    "sex": "F",
+    "birth": "c. 1804",
+    "death": "Unknown",
+    "gen": 16,
+    "parentId": "g6_gov_henry_dodge",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Daughter of Gov. Henry Dodge & Christina McDonald."
+  },
+  {
+    "id": "g7_nancy_dodge_madden",
+    "name": "Nancy Dodge (Madden)",
+    "sex": "F",
+    "birth": "c. 1806",
+    "death": "Unknown",
+    "gen": 16,
+    "parentId": "g6_gov_henry_dodge",
+    "spouse": "Thomas J. Madden",
+    "status": "Confirmed",
+    "note": "Daughter of Gov. Henry Dodge & Christina McDonald."
+  },
+  {
+    "id": "g7_capt_henry_lafayette_dodge",
+    "name": "Capt. Henry Lafayette Dodge",
+    "sex": "M",
+    "birth": "1810",
+    "death": "Nov 1856",
+    "gen": 16,
+    "parentId": "g6_gov_henry_dodge",
+    "spouse": "Adele / Navajo Nation (Kinyaa'\u00e1anii)",
+    "status": "Confirmed",
+    "note": "U.S. Indian Agent to the Navajo Nation in New Mexico Territory; father of Navajo leader Henry Chee Dodge."
+  },
+  {
+    "id": "g7_sen_augustus_caesar_dodge",
+    "name": "Sen. Augustus Caesar Dodge",
+    "sex": "M",
+    "birth": "Jan 2, 1812",
+    "death": "Nov 20, 1883",
+    "gen": 16,
+    "parentId": "g6_gov_henry_dodge",
+    "spouse": "Clara Ann Hertich",
+    "status": "Confirmed",
+    "note": "First U.S. Senator from Iowa (served alongside his father in the U.S. Senate) and U.S. Minister to Spain."
+  },
+  {
+    "id": "g7_christiana_dodge_clarke",
+    "name": "Christiana Dodge (Clarke)",
+    "sex": "F",
+    "birth": "c. 1816",
+    "death": "Unknown",
+    "gen": 16,
+    "parentId": "g6_gov_henry_dodge",
+    "spouse": "James Clarke",
+    "status": "Confirmed",
+    "note": "Married James Clarke, third Territorial Governor of Iowa."
+  },
+  {
+    "id": "g7_mary_dodge_street",
+    "name": "Mary Dodge (Street)",
+    "sex": "F",
+    "birth": "c. 1818",
+    "death": "Unknown",
+    "gen": 16,
+    "parentId": "g6_gov_henry_dodge",
+    "spouse": "William B. Street",
+    "status": "Confirmed",
+    "note": "Daughter of Gov. Henry Dodge & Christina McDonald."
+  },
+  {
+    "id": "g7_virginia_dodge_sibley",
+    "name": "Virginia Dodge (Sibley)",
+    "sex": "F",
+    "birth": "c. 1820",
+    "death": "Unknown",
+    "gen": 16,
+    "parentId": "g6_gov_henry_dodge",
+    "spouse": "George C. Sibley / John Sibley",
+    "status": "Confirmed",
+    "note": "Daughter of Gov. Henry Dodge & Christina McDonald."
+  }
+]);

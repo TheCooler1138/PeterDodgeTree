@@ -1,0 +1,122 @@
+registerFamilyUnit("capt_wait_rathbone.js", [
+  {
+    "id": "g14_rath_capt_wait",
+    "name": "Capt. Wait Rathbone",
+    "sex": "M",
+    "birth": "Aug 18, 1744",
+    "death": "Nov 14, 1832",
+    "gen": 14,
+    "parentId": "g13_rath_joshua",
+    "spouse": "Susannah Dodge / Mary Brown Palmer",
+    "status": "Confirmed",
+    "note": "Continental Army Captain; resided in Stonington, Connecticut, Troy, New York, and Hoboken, New Jersey."
+  },
+  {
+    "id": "g15_rath_mary_willard",
+    "name": "Mary C. Rathbone (Willard)",
+    "sex": "F",
+    "birth": "1770",
+    "death": "1864",
+    "gen": 15,
+    "parentId": "g14_rath_capt_wait",
+    "spouse": "Willard",
+    "status": "Confirmed",
+    "note": "Eldest child of Capt. Wait Rathbone & his first wife Susannah Dodge."
+  },
+  {
+    "id": "g15_rath_wait_jr",
+    "name": "Wait Rathbone Jr.",
+    "sex": "M",
+    "birth": "Jul 10, 1773",
+    "death": "Feb 2, 1847",
+    "gen": 15,
+    "parentId": "g14_rath_capt_wait",
+    "spouse": "Elizabeth 'Betsy' Carr",
+    "status": "Confirmed",
+    "note": "Son of Capt. Wait Rathbone & Susannah Dodge; resided in Rutland, Vermont."
+  },
+  {
+    "id": "g15_rath_rhoda_mcdonald",
+    "name": "Rhoda Rathbone (McDonald)",
+    "sex": "F",
+    "birth": "1776",
+    "death": "1825",
+    "gen": 15,
+    "parentId": "g14_rath_capt_wait",
+    "spouse": "McDonald",
+    "status": "Confirmed",
+    "note": "Daughter of Capt. Wait Rathbone & Susannah Dodge."
+  },
+  {
+    "id": "g15_rath_susanna_curtis",
+    "name": "Susanna Rathbone (Curtis / Hermans)",
+    "sex": "F",
+    "birth": "Mar 6, 1779",
+    "death": "Unknown",
+    "gen": 15,
+    "parentId": "g14_rath_capt_wait",
+    "spouse": "Curtis / Hermans",
+    "status": "Confirmed",
+    "note": "Eldest child of Capt. Wait Rathbone & his second wife Mary Brown Palmer."
+  },
+  {
+    "id": "g15_rath_delia_julia",
+    "name": "Delia Julia Rathbone",
+    "sex": "F",
+    "birth": "1782",
+    "death": "1791",
+    "gen": 15,
+    "parentId": "g14_rath_capt_wait",
+    "spouse": "Unmarried",
+    "status": "Confirmed",
+    "note": "Died in childhood."
+  },
+  {
+    "id": "g15_rath_william_palmer",
+    "name": "William Palmer Rathbone",
+    "sex": "M",
+    "birth": "Sep 21, 1782",
+    "death": "Unknown",
+    "gen": 15,
+    "parentId": "g14_rath_capt_wait",
+    "spouse": "Martha Ming Valleau",
+    "status": "Confirmed",
+    "note": "Resided in New York City and Parkersburg, Virginia (West Virginia)."
+  },
+  {
+    "id": "g15_rath_samuel_brown",
+    "name": "Samuel Brown Rathbone",
+    "sex": "M",
+    "birth": "Nov 19, 1786",
+    "death": "Unknown",
+    "gen": 15,
+    "parentId": "g14_rath_capt_wait",
+    "spouse": "Unmarried",
+    "status": "Confirmed",
+    "note": "Twin brother of Sophia Rathbone; U.S. Army lieutenant killed at the Battle of Queenston Heights (Oct 1812)."
+  },
+  {
+    "id": "g15_rath_sophia_ferris",
+    "name": "Sophia Rathbone (Ferris)",
+    "sex": "F",
+    "birth": "Nov 19, 1786",
+    "death": "Unknown",
+    "gen": 15,
+    "parentId": "g14_rath_capt_wait",
+    "spouse": "Ferris",
+    "status": "Confirmed",
+    "note": "Twin sister of Samuel Brown Rathbone."
+  },
+  {
+    "id": "g15_rath_elizabeth_maria",
+    "name": "Elizabeth Maria Rathbone",
+    "sex": "F",
+    "birth": "Feb 28, 1789",
+    "death": "1790",
+    "gen": 15,
+    "parentId": "g14_rath_capt_wait",
+    "spouse": "Unmarried",
+    "status": "Confirmed",
+    "note": "Died in infancy."
+  }
+]);

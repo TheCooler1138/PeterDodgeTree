@@ -1,0 +1,122 @@
+registerFamilyUnit("samuel_dodge.js", [
+  {
+    "id": "g11_samuel_salem",
+    "name": "Samuel Dodge",
+    "sex": "M",
+    "birth": "1645",
+    "death": "Dec 4, 1705",
+    "gen": 11,
+    "parentId": "g10_richard_dodge_salem",
+    "spouse": "Mary Parker",
+    "status": "Confirmed",
+    "note": "Resided in Ipswich, Massachusetts."
+  },
+  {
+    "id": "g12_samuel_jr_ipswich",
+    "name": "Samuel Dodge Jr.",
+    "sex": "M",
+    "birth": "Jan 22, 1668",
+    "death": "Unknown",
+    "gen": 12,
+    "parentId": "g11_samuel_salem",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Born in Ipswich, Massachusetts."
+  },
+  {
+    "id": "g12_joseph_ipswich",
+    "name": "Joseph Dodge",
+    "sex": "M",
+    "birth": "Feb 14, 1670",
+    "death": "Unknown",
+    "gen": 12,
+    "parentId": "g11_samuel_salem",
+    "spouse": "Martha White",
+    "status": "Confirmed",
+    "note": "Resided in Ipswich, Massachusetts."
+  },
+  {
+    "id": "g12_antipas_dodge",
+    "name": "Antipas Dodge",
+    "sex": "M",
+    "birth": "Sep 7, 1677",
+    "death": "Unknown",
+    "gen": 12,
+    "parentId": "g11_samuel_salem",
+    "spouse": "Joanna Low",
+    "status": "Confirmed",
+    "note": "Resided in Ipswich, Massachusetts."
+  },
+  {
+    "id": "g12_mary_dodge_ipswich",
+    "name": "Mary Dodge (Rice)",
+    "sex": "F",
+    "birth": "Jun 6, 1680",
+    "death": "Unknown",
+    "gen": 12,
+    "parentId": "g11_samuel_salem",
+    "spouse": "Rice",
+    "status": "Confirmed",
+    "note": "Daughter of Samuel Dodge & Mary Parker."
+  },
+  {
+    "id": "g12_amy_dodge",
+    "name": "Amy Dodge",
+    "sex": "F",
+    "birth": "Aug 27, 1682",
+    "death": "Unknown",
+    "gen": 12,
+    "parentId": "g11_samuel_salem",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Daughter of Samuel Dodge & Mary Parker."
+  },
+  {
+    "id": "g12_deborah_dodge_ipswich",
+    "name": "Deborah Dodge",
+    "sex": "F",
+    "birth": "Apr 1685",
+    "death": "Unknown",
+    "gen": 12,
+    "parentId": "g11_samuel_salem",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Daughter of Samuel Dodge & Mary Parker."
+  },
+  {
+    "id": "g12_jabez_dodge",
+    "name": "Jabez Dodge",
+    "sex": "M",
+    "birth": "Mar 22, 1686",
+    "death": "Oct 1774",
+    "gen": 12,
+    "parentId": "g11_samuel_salem",
+    "spouse": "Margery Knowlton",
+    "status": "Confirmed",
+    "note": "Resided in Ipswich and Manchester, Massachusetts."
+  },
+  {
+    "id": "g12_parker_dodge",
+    "name": "Parker Dodge",
+    "sex": "M",
+    "birth": "c. 1690",
+    "death": "Sep 1742",
+    "gen": 12,
+    "parentId": "g11_samuel_salem",
+    "spouse": "Mary Choate",
+    "status": "Confirmed",
+    "note": "Resided in Ipswich, Massachusetts."
+  },
+  {
+    "id": "g12_samuel_dodge_1692",
+    "name": "Samuel Dodge",
+    "sex": "M",
+    "birth": "Dec 11, 1692",
+    "death": "1764",
+    "gen": 12,
+    "parentId": "g11_samuel_salem",
+    "spouse": "Susanna Bishop",
+    "status": "Confirmed",
+    "note": "Youngest son of Samuel Dodge & Mary Parker."
+  }
+]);

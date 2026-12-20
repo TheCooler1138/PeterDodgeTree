@@ -1,0 +1,110 @@
+registerFamilyUnit("julia_parish_dodge.js", [
+  {
+    "id": "g9_julia_parish_dodge",
+    "name": "Julia Parish Dodge (Rea)",
+    "sex": "F",
+    "birth": "Jan 5, 1886",
+    "death": "May 29, 1965",
+    "gen": 18,
+    "parentId": "g8_cleveland_hoadley_dodge",
+    "spouse": "James Childs Rea",
+    "status": "Confirmed",
+    "note": "Daughter of Cleveland Hoadley Dodge & Grace Parish; civic leader in Pittsburgh, Pennsylvania."
+  },
+  {
+    "id": "g10_william_holdship_rea",
+    "name": "William Holdship Rea",
+    "sex": "M",
+    "birth": "1912",
+    "death": "1999",
+    "gen": 19,
+    "parentId": "g9_julia_parish_dodge",
+    "spouse": "Ingrid Shellabarger",
+    "status": "Confirmed",
+    "note": "Eldest son of James Childs Rea & Julia Parish Dodge; Pittsburgh civic and educational leader."
+  },
+  {
+    "id": "g10_cleveland_dodge_rea",
+    "name": "Cleveland Dodge Rea",
+    "sex": "M",
+    "birth": "1914",
+    "death": "1986",
+    "gen": 19,
+    "parentId": "g9_julia_parish_dodge",
+    "spouse": "Margaret Kenerson",
+    "status": "Confirmed",
+    "note": "Son of James Childs Rea & Julia Parish Dodge."
+  },
+  {
+    "id": "g10_grace_dodge_rea",
+    "name": "Grace Dodge Rea (Garrett)",
+    "sex": "F",
+    "birth": "1915",
+    "death": "2008",
+    "gen": 19,
+    "parentId": "g9_julia_parish_dodge",
+    "spouse": "Harrison Garrett",
+    "status": "Confirmed",
+    "note": "Daughter of James Childs Rea & Julia Parish Dodge."
+  },
+  {
+    "id": "g10_james_childs_rea_jr",
+    "name": "James Childs Rea Jr.",
+    "sex": "M",
+    "birth": "1917",
+    "death": "1987",
+    "gen": 19,
+    "parentId": "g9_julia_parish_dodge",
+    "spouse": "Mary Campbell",
+    "status": "Confirmed",
+    "note": "Son of James Childs Rea & Julia Parish Dodge."
+  },
+  {
+    "id": "g10_ruth_rea_howell",
+    "name": "Ruth Rea (Howell)",
+    "sex": "F",
+    "birth": "1919",
+    "death": "2011",
+    "gen": 19,
+    "parentId": "g9_julia_parish_dodge",
+    "spouse": "Alfred H. Howell",
+    "status": "Confirmed",
+    "note": "Daughter of James Childs Rea & Julia Parish Dodge."
+  },
+  {
+    "id": "g10_bayard_rea",
+    "name": "Bayard Rea",
+    "sex": "M",
+    "birth": "1922",
+    "death": "2006",
+    "gen": 19,
+    "parentId": "g9_julia_parish_dodge",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Son of James Childs Rea & Julia Parish Dodge."
+  },
+  {
+    "id": "g10_mary_rea_weidlein",
+    "name": "Mary Rea (Weidlein)",
+    "sex": "F",
+    "birth": "1924",
+    "death": "Unknown",
+    "gen": 19,
+    "parentId": "g9_julia_parish_dodge",
+    "spouse": "Edward R. Weidlein Jr.",
+    "status": "Confirmed",
+    "note": "Daughter of James Childs Rea & Julia Parish Dodge."
+  },
+  {
+    "id": "g10_rev_john_rea",
+    "name": "Rev. John Rea",
+    "sex": "M",
+    "birth": "1927",
+    "death": "Unknown",
+    "gen": 19,
+    "parentId": "g9_julia_parish_dodge",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Youngest son of James Childs Rea & Julia Parish Dodge."
+  }
+]);

@@ -1,0 +1,110 @@
+registerFamilyUnit("david_britain_dodge.js", [
+  {
+    "id": "g3_david_britain",
+    "name": "David Britain Dodge",
+    "sex": "M",
+    "birth": "1691",
+    "death": "1764",
+    "gen": 12,
+    "parentId": "g2_john",
+    "spouse": "Rebecca Yeomans",
+    "status": "Confirmed",
+    "note": "Moved from Block Island to Colchester, Connecticut; father of eight sons."
+  },
+  {
+    "id": "g4_david_1719",
+    "name": "David Dodge",
+    "sex": "M",
+    "birth": "1719",
+    "death": "Unknown",
+    "gen": 13,
+    "parentId": "g3_david_britain",
+    "spouse": "Anna Low",
+    "status": "Confirmed",
+    "note": "Eldest son of David Britain Dodge; resided in Colchester, Connecticut."
+  },
+  {
+    "id": "g4_jonathan_1721",
+    "name": "Jonathan Dodge",
+    "sex": "M",
+    "birth": "1721",
+    "death": "1794",
+    "gen": 13,
+    "parentId": "g3_david_britain",
+    "spouse": "Mercy Williams",
+    "status": "Confirmed",
+    "note": "Born in Colchester, Connecticut; settled in Groton and Colchester."
+  },
+  {
+    "id": "g4_alexander_1723",
+    "name": "Alexander Dodge",
+    "sex": "M",
+    "birth": "1723",
+    "death": "Unknown",
+    "gen": 13,
+    "parentId": "g3_david_britain",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Son of David Britain Dodge of Colchester, Connecticut."
+  },
+  {
+    "id": "g4_daniel_db",
+    "name": "Daniel Dodge",
+    "sex": "M",
+    "birth": "bet. 1724\u20131738",
+    "death": "Unknown",
+    "gen": 13,
+    "parentId": "g3_david_britain",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Son of David Britain Dodge of Colchester, Connecticut."
+  },
+  {
+    "id": "g4_john_db",
+    "name": "John Dodge",
+    "sex": "M",
+    "birth": "bet. 1724\u20131738",
+    "death": "Unknown",
+    "gen": 13,
+    "parentId": "g3_david_britain",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Son of David Britain Dodge of Colchester, Connecticut."
+  },
+  {
+    "id": "g4_amos_db",
+    "name": "Amos Dodge",
+    "sex": "M",
+    "birth": "bet. 1724\u20131738",
+    "death": "Unknown",
+    "gen": 13,
+    "parentId": "g3_david_britain",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Son of David Britain Dodge of Colchester, Connecticut."
+  },
+  {
+    "id": "g4_moses_db",
+    "name": "Moses Dodge",
+    "sex": "M",
+    "birth": "bet. 1724\u20131738",
+    "death": "Unknown",
+    "gen": 13,
+    "parentId": "g3_david_britain",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Son of David Britain Dodge of Colchester, Connecticut."
+  },
+  {
+    "id": "g4_george_db",
+    "name": "George Dodge",
+    "sex": "M",
+    "birth": "bet. 1724\u20131738",
+    "death": "Unknown",
+    "gen": 13,
+    "parentId": "g3_david_britain",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Son of David Britain Dodge of Colchester, Connecticut."
+  }
+]);

@@ -1,0 +1,110 @@
+registerFamilyUnit("capt_samuel_dodge.js", [
+  {
+    "id": "g4_capt_samuel",
+    "name": "Capt. Samuel Dodge",
+    "sex": "M",
+    "birth": "1730",
+    "death": "Oct 4, 1807",
+    "gen": 13,
+    "parentId": "g3_samuel_sr",
+    "spouse": "Helena Amerman",
+    "status": "Confirmed",
+    "note": "Revolutionary War officer from New York; father of eight sons."
+  },
+  {
+    "id": "g5_samuel_sam",
+    "name": "Samuel Dodge",
+    "sex": "M",
+    "birth": "1754",
+    "death": "Unknown",
+    "gen": 14,
+    "parentId": "g4_capt_samuel",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Eldest son of Capt. Samuel Dodge & Helena Amerman."
+  },
+  {
+    "id": "g5_henry_sam",
+    "name": "Henry Dodge",
+    "sex": "M",
+    "birth": "Apr 12, 1756",
+    "death": "Dec 19, 1820",
+    "gen": 14,
+    "parentId": "g4_capt_samuel",
+    "spouse": "Sarah Rosecrans",
+    "status": "Confirmed",
+    "note": "Resided in Poughkeepsie, Dutchess County, New York."
+  },
+  {
+    "id": "g5_william_sam",
+    "name": "William Dodge",
+    "sex": "M",
+    "birth": "1758",
+    "death": "Unknown",
+    "gen": 14,
+    "parentId": "g4_capt_samuel",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Son of Capt. Samuel Dodge & Helena Amerman."
+  },
+  {
+    "id": "g5_james_sam",
+    "name": "James Dodge",
+    "sex": "M",
+    "birth": "1761",
+    "death": "Unknown",
+    "gen": 14,
+    "parentId": "g4_capt_samuel",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Son of Capt. Samuel Dodge & Helena Amerman."
+  },
+  {
+    "id": "g5_richard_sam",
+    "name": "Richard Dodge",
+    "sex": "M",
+    "birth": "Dec 31, 1762",
+    "death": "Sep 1832",
+    "gen": 14,
+    "parentId": "g4_capt_samuel",
+    "spouse": "Anne Sarah Irving",
+    "status": "Confirmed",
+    "note": "Brigadier General in the War of 1812; married Anne Sarah Irving, sister of author Washington Irving."
+  },
+  {
+    "id": "g5_ezekiel_sam",
+    "name": "Ezekiel Dodge",
+    "sex": "M",
+    "birth": "1763",
+    "death": "Unknown",
+    "gen": 14,
+    "parentId": "g4_capt_samuel",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Son of Capt. Samuel Dodge & Helena Amerman."
+  },
+  {
+    "id": "g5_daniel_sam",
+    "name": "Daniel Dodge",
+    "sex": "M",
+    "birth": "1768",
+    "death": "Unknown",
+    "gen": 14,
+    "parentId": "g4_capt_samuel",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Son of Capt. Samuel Dodge & Helena Amerman."
+  },
+  {
+    "id": "g5_john_sam",
+    "name": "John Dodge",
+    "sex": "M",
+    "birth": "c. 1770",
+    "death": "Unknown",
+    "gen": 14,
+    "parentId": "g4_capt_samuel",
+    "spouse": "Margaret Wood",
+    "status": "Confirmed",
+    "note": "Son of Capt. Samuel Dodge; father of miniature painter John Wood Dodge."
+  }
+]);

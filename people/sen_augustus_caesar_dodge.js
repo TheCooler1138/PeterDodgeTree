@@ -1,0 +1,110 @@
+registerFamilyUnit("sen_augustus_caesar_dodge.js", [
+  {
+    "id": "g7_sen_augustus_caesar_dodge",
+    "name": "Sen. Augustus Caesar Dodge",
+    "sex": "M",
+    "birth": "Jan 2, 1812",
+    "death": "Nov 20, 1883",
+    "gen": 16,
+    "parentId": "g6_gov_henry_dodge",
+    "spouse": "Clara Ann Hertich",
+    "status": "Confirmed",
+    "note": "First U.S. Senator from Iowa (1848\u20131855) and U.S. Minister to Spain; resided in Burlington, Iowa."
+  },
+  {
+    "id": "g8_william_israel_dodge",
+    "name": "William Israel Dodge",
+    "sex": "M",
+    "birth": "1838",
+    "death": "1839",
+    "gen": 17,
+    "parentId": "g7_sen_augustus_caesar_dodge",
+    "spouse": "Unmarried",
+    "status": "Confirmed",
+    "note": "Eldest son of Sen. Augustus Caesar Dodge & Clara Ann Hertich; died in infancy."
+  },
+  {
+    "id": "g8_marceline_m_dodge",
+    "name": "Marceline M. Dodge",
+    "sex": "F",
+    "birth": "1840",
+    "death": "1849",
+    "gen": 17,
+    "parentId": "g7_sen_augustus_caesar_dodge",
+    "spouse": "Unmarried",
+    "status": "Confirmed",
+    "note": "Daughter of Sen. Augustus Caesar Dodge & Clara Ann Hertich; died in childhood."
+  },
+  {
+    "id": "g8_augustus_villars_dodge",
+    "name": "Augustus Villars Dodge",
+    "sex": "M",
+    "birth": "Jan 31, 1843",
+    "death": "1888",
+    "gen": 17,
+    "parentId": "g7_sen_augustus_caesar_dodge",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Born in Ste. Genevieve, Missouri; resided in Burlington, Iowa."
+  },
+  {
+    "id": "g8_christiana_dodge_acd",
+    "name": "Christiana Dodge",
+    "sex": "F",
+    "birth": "1846",
+    "death": "1847",
+    "gen": 17,
+    "parentId": "g7_sen_augustus_caesar_dodge",
+    "spouse": "Unmarried",
+    "status": "Confirmed",
+    "note": "Daughter of Sen. Augustus Caesar Dodge & Clara Ann Hertich; died in infancy."
+  },
+  {
+    "id": "g8_clara_a_dodge",
+    "name": "Clara A. Dodge",
+    "sex": "F",
+    "birth": "1847",
+    "death": "1848",
+    "gen": 17,
+    "parentId": "g7_sen_augustus_caesar_dodge",
+    "spouse": "Unmarried",
+    "status": "Confirmed",
+    "note": "Daughter of Sen. Augustus Caesar Dodge & Clara Ann Hertich; died in infancy."
+  },
+  {
+    "id": "g8_henry_j_dodge",
+    "name": "Henry J. Dodge",
+    "sex": "M",
+    "birth": "1850",
+    "death": "1851",
+    "gen": 17,
+    "parentId": "g7_sen_augustus_caesar_dodge",
+    "spouse": "Unmarried",
+    "status": "Confirmed",
+    "note": "Son of Sen. Augustus Caesar Dodge & Clara Ann Hertich; died in infancy."
+  },
+  {
+    "id": "g8_charles_jones_dodge",
+    "name": "Charles Jones Dodge",
+    "sex": "M",
+    "birth": "Dec 31, 1852",
+    "death": "1889",
+    "gen": 17,
+    "parentId": "g7_sen_augustus_caesar_dodge",
+    "spouse": "Ella M. Craig",
+    "status": "Confirmed",
+    "note": "Resided in Burlington, Des Moines County, Iowa."
+  },
+  {
+    "id": "g8_william_wallace_dodge",
+    "name": "William Wallace Dodge",
+    "sex": "M",
+    "birth": "Apr 25, 1854",
+    "death": "1922",
+    "gen": 17,
+    "parentId": "g7_sen_augustus_caesar_dodge",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Iowa State Senator and attorney in Burlington, Iowa."
+  }
+]);

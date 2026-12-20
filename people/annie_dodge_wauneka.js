@@ -1,0 +1,122 @@
+registerFamilyUnit("annie_dodge_wauneka.js", [
+  {
+    "id": "g9_annie_dodge_wauneka",
+    "name": "Annie Dodge Wauneka",
+    "sex": "F",
+    "birth": "Apr 11, 1910",
+    "death": "Nov 10, 1997",
+    "gen": 18,
+    "parentId": "g8_henry_chee_dodge",
+    "spouse": "George Wauneka",
+    "status": "Confirmed",
+    "note": "Navajo Nation Councilwoman and Presidential Medal of Freedom recipient; resided in Klagetoh, Arizona."
+  },
+  {
+    "id": "g10_georgia_ann_plummer",
+    "name": "Georgia Ann Wauneka (Plummer)",
+    "sex": "F",
+    "birth": "c. 1930",
+    "death": "Unknown",
+    "gen": 19,
+    "parentId": "g9_annie_dodge_wauneka",
+    "spouse": "Plummer",
+    "status": "Confirmed",
+    "note": "Daughter of George Wauneka & Annie Dodge Wauneka."
+  },
+  {
+    "id": "g10_henry_chee_wauneka",
+    "name": "Henry Chee Wauneka",
+    "sex": "M",
+    "birth": "c. 1932",
+    "death": "Unknown",
+    "gen": 19,
+    "parentId": "g9_annie_dodge_wauneka",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Son of George Wauneka & Annie Dodge Wauneka."
+  },
+  {
+    "id": "g10_irma_wauneka_bluehouse",
+    "name": "Irma Wauneka (Bluehouse)",
+    "sex": "F",
+    "birth": "c. 1934",
+    "death": "Unknown",
+    "gen": 19,
+    "parentId": "g9_annie_dodge_wauneka",
+    "spouse": "Bluehouse",
+    "status": "Confirmed",
+    "note": "Daughter of George Wauneka & Annie Dodge Wauneka."
+  },
+  {
+    "id": "g10_franklin_wauneka",
+    "name": "Franklin Wauneka",
+    "sex": "M",
+    "birth": "c. 1936",
+    "death": "Unknown",
+    "gen": 19,
+    "parentId": "g9_annie_dodge_wauneka",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Son of George Wauneka & Annie Dodge Wauneka."
+  },
+  {
+    "id": "g10_lorencita_wauneka_cohoe",
+    "name": "Lorencita Wauneka (Cohoe)",
+    "sex": "F",
+    "birth": "c. 1938",
+    "death": "Unknown",
+    "gen": 19,
+    "parentId": "g9_annie_dodge_wauneka",
+    "spouse": "Cohoe",
+    "status": "Confirmed",
+    "note": "Daughter of George Wauneka & Annie Dodge Wauneka."
+  },
+  {
+    "id": "g10_sally_wauneka",
+    "name": "Sally S. Wauneka",
+    "sex": "F",
+    "birth": "c. 1940",
+    "death": "Unknown",
+    "gen": 19,
+    "parentId": "g9_annie_dodge_wauneka",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Daughter of George Wauneka & Annie Dodge Wauneka."
+  },
+  {
+    "id": "g10_george_wauneka_jr",
+    "name": "George L. Wauneka Jr.",
+    "sex": "M",
+    "birth": "c. 1942",
+    "death": "Unknown",
+    "gen": 19,
+    "parentId": "g9_annie_dodge_wauneka",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Son of George Wauneka & Annie Dodge Wauneka."
+  },
+  {
+    "id": "g10_norman_wauneka",
+    "name": "Norman Wauneka",
+    "sex": "M",
+    "birth": "c. 1944",
+    "death": "Unknown",
+    "gen": 19,
+    "parentId": "g9_annie_dodge_wauneka",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Son of George Wauneka & Annie Dodge Wauneka."
+  },
+  {
+    "id": "g10_timothy_wauneka",
+    "name": "Timothy Wauneka",
+    "sex": "M",
+    "birth": "c. 1946",
+    "death": "Unknown",
+    "gen": 19,
+    "parentId": "g9_annie_dodge_wauneka",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Son of George Wauneka & Annie Dodge Wauneka."
+  }
+]);

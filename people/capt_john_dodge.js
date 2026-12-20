@@ -1,0 +1,110 @@
+registerFamilyUnit("capt_john_dodge.js", [
+  {
+    "id": "g11_capt_john_salem",
+    "name": "Capt. John Dodge",
+    "sex": "M",
+    "birth": "bap. Dec 29, 1636",
+    "death": "Oct 11, 1711",
+    "gen": 11,
+    "parentId": "g10_richard_dodge_salem",
+    "spouse": "Sarah Proctor / Elizabeth Woodbury",
+    "status": "Confirmed",
+    "note": "Eldest son of Richard Dodge of Salem; Captain in King Philip's War and Deputy to the Massachusetts General Court from Beverly."
+  },
+  {
+    "id": "g12_deliverance_dodge_parker",
+    "name": "Deliverance Dodge (Parker)",
+    "sex": "F",
+    "birth": "Mar 10, 1661",
+    "death": "1718",
+    "gen": 12,
+    "parentId": "g11_capt_john_salem",
+    "spouse": "John Parker",
+    "status": "Confirmed",
+    "note": "Born in Beverly, Massachusetts; married John Parker of Reading."
+  },
+  {
+    "id": "g12_john_dodge_jr_bev",
+    "name": "John Dodge Jr.",
+    "sex": "M",
+    "birth": "Apr 15, 1662",
+    "death": "Jan 18, 1704",
+    "gen": 12,
+    "parentId": "g11_capt_john_salem",
+    "spouse": "Martha Fisk / Ruth Grover",
+    "status": "Confirmed",
+    "note": "Resided in Beverly and Wenham, Massachusetts."
+  },
+  {
+    "id": "g12_josiah_dodge_bev",
+    "name": "Josiah Dodge",
+    "sex": "M",
+    "birth": "Jun 4, 1665",
+    "death": "Jan 19, 1715",
+    "gen": 12,
+    "parentId": "g11_capt_john_salem",
+    "spouse": "Lydia Fisk / Sarah Fisk",
+    "status": "Confirmed",
+    "note": "Resided in Wenham, Massachusetts."
+  },
+  {
+    "id": "g12_sarah_dodge_gage",
+    "name": "Sarah Dodge (Gage)",
+    "sex": "F",
+    "birth": "Jan 13, 1668",
+    "death": "aft. 1711",
+    "gen": 12,
+    "parentId": "g11_capt_john_salem",
+    "spouse": "Daniel Gage",
+    "status": "Confirmed",
+    "note": "Married Daniel Gage of Bradford, Massachusetts."
+  },
+  {
+    "id": "g12_ebenezer_dodge_bev",
+    "name": "Ebenezer Dodge",
+    "sex": "M",
+    "birth": "Aug 1, 1670",
+    "death": "Feb 13, 1718",
+    "gen": 12,
+    "parentId": "g11_capt_john_salem",
+    "spouse": "Lydia Nowell",
+    "status": "Confirmed",
+    "note": "Resided in Beverly, Massachusetts."
+  },
+  {
+    "id": "g12_mary_dodge_trask",
+    "name": "Mary Dodge (Trask)",
+    "sex": "F",
+    "birth": "Aug 15, 1672",
+    "death": "Oct 1723",
+    "gen": 12,
+    "parentId": "g11_capt_john_salem",
+    "spouse": "John Trask",
+    "status": "Confirmed",
+    "note": "Married John Trask of Salem, Massachusetts."
+  },
+  {
+    "id": "g12_deborah_dodge_littlefield",
+    "name": "Deborah Dodge (Littlefield)",
+    "sex": "F",
+    "birth": "Dec 6, 1674",
+    "death": "Jul 8, 1718",
+    "gen": 12,
+    "parentId": "g11_capt_john_salem",
+    "spouse": "Joseph Littlefield",
+    "status": "Confirmed",
+    "note": "Married Joseph Littlefield of Wells, Maine."
+  },
+  {
+    "id": "g12_andrew_dodge",
+    "name": "Andrew Dodge",
+    "sex": "M",
+    "birth": "Oct 29, 1676",
+    "death": "Feb 17, 1748",
+    "gen": 12,
+    "parentId": "g11_capt_john_salem",
+    "spouse": "Hannah Fisk / Sarah Andrews",
+    "status": "Confirmed",
+    "note": "Resided in Beverly and Windham, Connecticut."
+  }
+]);

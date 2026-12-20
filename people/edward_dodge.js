@@ -1,0 +1,110 @@
+registerFamilyUnit("edward_dodge.js", [
+  {
+    "id": "g11_edward_salem",
+    "name": "Edward Dodge",
+    "sex": "M",
+    "birth": "1647",
+    "death": "Feb 13, 1727",
+    "gen": 11,
+    "parentId": "g10_richard_dodge_salem",
+    "spouse": "Mary Haskell",
+    "status": "Confirmed",
+    "note": "Resided in North Beverly, Massachusetts."
+  },
+  {
+    "id": "g12_mary_dodge_woodbury",
+    "name": "Mary Dodge (Woodbury)",
+    "sex": "F",
+    "birth": "Apr 21, 1675",
+    "death": "Nov 20, 1763",
+    "gen": 12,
+    "parentId": "g11_edward_salem",
+    "spouse": "Peter Woodbury",
+    "status": "Confirmed",
+    "note": "Married Deacon Peter Woodbury of Beverly, Massachusetts."
+  },
+  {
+    "id": "g12_elinor_dodge_woodbury",
+    "name": "Elinor Dodge (Woodbury)",
+    "sex": "F",
+    "birth": "c. 1677",
+    "death": "Unknown",
+    "gen": 12,
+    "parentId": "g11_edward_salem",
+    "spouse": "Thomas Bray / Ebenezer Woodbury",
+    "status": "Confirmed",
+    "note": "Daughter of Edward Dodge & Mary Haskell."
+  },
+  {
+    "id": "g12_jonathan_dodge_bev",
+    "name": "Jonathan Dodge",
+    "sex": "M",
+    "birth": "Jul 3, 1679",
+    "death": "Feb 1756",
+    "gen": 12,
+    "parentId": "g11_edward_salem",
+    "spouse": "Elizabeth Goodhue / Jerusha Woodbury",
+    "status": "Confirmed",
+    "note": "Resided in Beverly, Massachusetts."
+  },
+  {
+    "id": "g12_edith_dodge_wood",
+    "name": "Edith Dodge (Wood)",
+    "sex": "F",
+    "birth": "Jan 3, 1681",
+    "death": "Nov 3, 1743",
+    "gen": 12,
+    "parentId": "g11_edward_salem",
+    "spouse": "Israel Wood",
+    "status": "Confirmed",
+    "note": "Married Israel Wood of Beverly, Massachusetts."
+  },
+  {
+    "id": "g12_ruth_dodge_balch",
+    "name": "Ruth Dodge (Balch)",
+    "sex": "F",
+    "birth": "Aug 15, 1685",
+    "death": "Jan 9, 1727",
+    "gen": 12,
+    "parentId": "g11_edward_salem",
+    "spouse": "Israel Balch",
+    "status": "Confirmed",
+    "note": "Married Israel Balch of Beverly, Massachusetts."
+  },
+  {
+    "id": "g12_edward_dodge_jr",
+    "name": "Edward Dodge Jr.",
+    "sex": "M",
+    "birth": "c. 1687",
+    "death": "Mar 17, 1751",
+    "gen": 12,
+    "parentId": "g11_edward_salem",
+    "spouse": "Abigail Hayward",
+    "status": "Confirmed",
+    "note": "Resided in Beverly, Massachusetts."
+  },
+  {
+    "id": "g12_hannah_dodge_green",
+    "name": "Hannah Dodge (Green)",
+    "sex": "F",
+    "birth": "1692",
+    "death": "Unknown",
+    "gen": 12,
+    "parentId": "g11_edward_salem",
+    "spouse": "Samuel Green",
+    "status": "Confirmed",
+    "note": "Daughter of Edward Dodge & Mary Haskell."
+  },
+  {
+    "id": "g12_mark_dodge_bev",
+    "name": "Mark Dodge",
+    "sex": "M",
+    "birth": "1694",
+    "death": "Unknown",
+    "gen": 12,
+    "parentId": "g11_edward_salem",
+    "spouse": "Sarah Dodge / Elizabeth Woodbury",
+    "status": "Confirmed",
+    "note": "Resided in Beverly, Massachusetts."
+  }
+]);

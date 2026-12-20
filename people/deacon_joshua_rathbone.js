@@ -1,0 +1,110 @@
+registerFamilyUnit("deacon_joshua_rathbone.js", [
+  {
+    "id": "g14_rath_deacon_joshua",
+    "name": "Deacon Joshua Rathbone",
+    "sex": "M",
+    "birth": "Sep 7, 1723",
+    "death": "Jun 3, 1807",
+    "gen": 14,
+    "parentId": "g13_rath_jonathan",
+    "spouse": "Sarah Tennant / Abigail",
+    "status": "Confirmed",
+    "note": "Church deacon in Colchester, Connecticut; married Sarah Tennant on Dec 4, 1745."
+  },
+  {
+    "id": "g15_rath_elizabeth_1747",
+    "name": "Elizabeth Rathbone",
+    "sex": "F",
+    "birth": "Jun 9, 1747",
+    "death": "Unknown",
+    "gen": 15,
+    "parentId": "g14_rath_deacon_joshua",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Eldest child of Deacon Joshua Rathbone & Sarah Tennant."
+  },
+  {
+    "id": "g15_rath_tabitha_treadway",
+    "name": "Tabitha Rathbone (Treadway / Holmes)",
+    "sex": "F",
+    "birth": "Aug 4, 1749",
+    "death": "Unknown",
+    "gen": 15,
+    "parentId": "g14_rath_deacon_joshua",
+    "spouse": "Treadway / Holmes",
+    "status": "Confirmed",
+    "note": "Born in Colchester, Connecticut."
+  },
+  {
+    "id": "g15_rath_joshua_colchester",
+    "name": "Joshua Rathbone",
+    "sex": "M",
+    "birth": "May 7, 1751",
+    "death": "Unknown",
+    "gen": 15,
+    "parentId": "g14_rath_deacon_joshua",
+    "spouse": "Eunice Martin",
+    "status": "Confirmed",
+    "note": "Married Eunice Martin."
+  },
+  {
+    "id": "g15_rath_sarah_chamberlain",
+    "name": "Sarah Rathbone (Chamberlain)",
+    "sex": "F",
+    "birth": "Nov 23, 1752",
+    "death": "Unknown",
+    "gen": 15,
+    "parentId": "g14_rath_deacon_joshua",
+    "spouse": "Chamberlain",
+    "status": "Confirmed",
+    "note": "Removed to Richfield Springs, New York."
+  },
+  {
+    "id": "g15_rath_moses_colchester",
+    "name": "Moses Rathbone",
+    "sex": "M",
+    "birth": "Nov 12, 1754",
+    "death": "Unknown",
+    "gen": 15,
+    "parentId": "g14_rath_deacon_joshua",
+    "spouse": "Olive Ransom",
+    "status": "Confirmed",
+    "note": "Married Olive Ransom."
+  },
+  {
+    "id": "g15_rath_lucy_1756",
+    "name": "Lucy Rathbone",
+    "sex": "F",
+    "birth": "1756",
+    "death": "Unknown",
+    "gen": 15,
+    "parentId": "g14_rath_deacon_joshua",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Born in Colchester, Connecticut."
+  },
+  {
+    "id": "g15_rath_samuel_colchester",
+    "name": "Samuel Rathbone",
+    "sex": "M",
+    "birth": "Sep 12, 1758",
+    "death": "Feb 16, 1831",
+    "gen": 15,
+    "parentId": "g14_rath_deacon_joshua",
+    "spouse": "Lydia Sparhawk",
+    "status": "Confirmed",
+    "note": "Twin brother of Anna Rathbone; resided in Colchester, Connecticut."
+  },
+  {
+    "id": "g15_rath_anna_holmes",
+    "name": "Anna Rathbone (Holmes)",
+    "sex": "F",
+    "birth": "Sep 12, 1758",
+    "death": "Unknown",
+    "gen": 15,
+    "parentId": "g14_rath_deacon_joshua",
+    "spouse": "Holmes",
+    "status": "Confirmed",
+    "note": "Twin sister of Samuel Rathbone; married Holmes."
+  }
+]);
