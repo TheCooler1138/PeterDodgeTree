@@ -9,11 +9,11 @@ registerFamilyUnit("tristram_dodge_jr.js", [
     "parentId": "g1_tristram",
     "spouse": "Dorcas Dickens",
     "status": "Confirmed",
-    "note": "Remained on Block Island; married Dorcas Dickens."
+    "note": "Died on Block Island in the 87th year of his age; married Dorcas Dickens on Jan 30, 1679."
   },
   {
     "id": "g3_ebenezer",
-    "name": "Ebenezer Dodge",
+    "name": "Ebenezer Dickens Dodge",
     "sex": "M",
     "birth": "1681",
     "death": "Unknown",
@@ -21,7 +21,7 @@ registerFamilyUnit("tristram_dodge_jr.js", [
     "parentId": "g2_tristram_jr",
     "spouse": "Unknown",
     "status": "Confirmed",
-    "note": "Born on Block Island."
+    "note": "Eldest son of Tristram Dodge Jr. & Dorcas Dickens on Block Island."
   },
   {
     "id": "g3_nathaniel",
@@ -37,15 +37,15 @@ registerFamilyUnit("tristram_dodge_jr.js", [
   },
   {
     "id": "g3_thomas_tristram",
-    "name": "Thomas Dodge (of Cow Neck)",
+    "name": "Thomas Dodge",
     "sex": "M",
     "birth": "1684",
     "death": "1755",
     "gen": 12,
     "parentId": "g2_tristram_jr",
-    "spouse": "Sarah",
+    "spouse": "Elizabeth",
     "status": "Confirmed",
-    "note": "Relocated to Cow Neck, Long Island, New York."
+    "note": "Settled at Cow Neck (Port Washington), Long Island, New York."
   },
   {
     "id": "g3_hezekiah",
@@ -57,7 +57,31 @@ registerFamilyUnit("tristram_dodge_jr.js", [
     "parentId": "g2_tristram_jr",
     "spouse": "Patience",
     "status": "Confirmed",
-    "note": "Remained on Block Island."
+    "note": "Remained on Block Island, Rhode Island."
+  },
+  {
+    "id": "g3_dorcas_jr",
+    "name": "Dorcas Dodge",
+    "sex": "F",
+    "birth": "c. 1692",
+    "death": "Unknown",
+    "gen": 12,
+    "parentId": "g2_tristram_jr",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Daughter of Tristram Dodge Jr. & Dorcas Dickens recorded in New Shoreham."
+  },
+  {
+    "id": "g3_sarah_tristram",
+    "name": "Sarah Dodge",
+    "sex": "F",
+    "birth": "c. 1694",
+    "death": "Unknown",
+    "gen": 12,
+    "parentId": "g2_tristram_jr",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Daughter of Tristram Dodge Jr. & Dorcas Dickens recorded in New Shoreham."
   },
   {
     "id": "g3_tristram_iii",
@@ -67,7 +91,7 @@ registerFamilyUnit("tristram_dodge_jr.js", [
     "death": "bef. 1785",
     "gen": 12,
     "parentId": "g2_tristram_jr",
-    "spouse": "Sarah",
+    "spouse": "Sarah Hawxhurst",
     "status": "Confirmed",
     "note": "Settled in Oyster Bay, Long Island, New York."
   }
