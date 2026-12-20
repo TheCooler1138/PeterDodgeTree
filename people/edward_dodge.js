@@ -1,110 +1,29 @@
-registerFamilyUnit("edward_dodge.js", [
+// people/edward_dodge.js
+// Family unit for Edward Dodge of Wrotham (second son of John Dodge of Rotham)
+
+window.registerFamilyUnit("edward_dodge.js", [
   {
-    "id": "g11_edward_salem",
-    "name": "Edward Dodge",
-    "sex": "M",
-    "birth": "1647",
-    "death": "Feb 13, 1727",
-    "gen": 11,
-    "parentId": "g10_richard_dodge_salem",
-    "spouse": "Mary Haskell",
-    "status": "Confirmed",
-    "note": "Resided in North Beverly, Massachusetts."
+    id: "g8_edward_dodge",
+    name: "Edward Dodge",
+    sex: "M",
+    gen: 8,
+    birth: "",
+    death: "26 Dec 1597",
+    spouse: "Margery Bathurst",
+    status: "Confirmed",
+    parentId: "g7_john_dodge_rotham",
+    note: "Second son of John Dodge of Rotham (Wrotham, Kent) and Elizabeth Carlton. Acquired Lechlade Place, Gloucestershire (1588) and established the Charity of Edward Dodge in Wrotham. Married Margery, daughter of Edward Bathurst of Kent."
   },
   {
-    "id": "g12_mary_dodge_woodbury",
-    "name": "Mary Dodge (Woodbury)",
-    "sex": "F",
-    "birth": "Apr 21, 1675",
-    "death": "Nov 20, 1763",
-    "gen": 12,
-    "parentId": "g11_edward_salem",
-    "spouse": "Peter Woodbury",
-    "status": "Confirmed",
-    "note": "Married Deacon Peter Woodbury of Beverly, Massachusetts."
-  },
-  {
-    "id": "g12_elinor_dodge_woodbury",
-    "name": "Elinor Dodge (Woodbury)",
-    "sex": "F",
-    "birth": "c. 1677",
-    "death": "Unknown",
-    "gen": 12,
-    "parentId": "g11_edward_salem",
-    "spouse": "Thomas Bray / Ebenezer Woodbury",
-    "status": "Confirmed",
-    "note": "Daughter of Edward Dodge & Mary Haskell."
-  },
-  {
-    "id": "g12_jonathan_dodge_bev",
-    "name": "Jonathan Dodge",
-    "sex": "M",
-    "birth": "Jul 3, 1679",
-    "death": "Feb 1756",
-    "gen": 12,
-    "parentId": "g11_edward_salem",
-    "spouse": "Elizabeth Goodhue / Jerusha Woodbury",
-    "status": "Confirmed",
-    "note": "Resided in Beverly, Massachusetts."
-  },
-  {
-    "id": "g12_edith_dodge_wood",
-    "name": "Edith Dodge (Wood)",
-    "sex": "F",
-    "birth": "Jan 3, 1681",
-    "death": "Nov 3, 1743",
-    "gen": 12,
-    "parentId": "g11_edward_salem",
-    "spouse": "Israel Wood",
-    "status": "Confirmed",
-    "note": "Married Israel Wood of Beverly, Massachusetts."
-  },
-  {
-    "id": "g12_ruth_dodge_balch",
-    "name": "Ruth Dodge (Balch)",
-    "sex": "F",
-    "birth": "Aug 15, 1685",
-    "death": "Jan 9, 1727",
-    "gen": 12,
-    "parentId": "g11_edward_salem",
-    "spouse": "Israel Balch",
-    "status": "Confirmed",
-    "note": "Married Israel Balch of Beverly, Massachusetts."
-  },
-  {
-    "id": "g12_edward_dodge_jr",
-    "name": "Edward Dodge Jr.",
-    "sex": "M",
-    "birth": "c. 1687",
-    "death": "Mar 17, 1751",
-    "gen": 12,
-    "parentId": "g11_edward_salem",
-    "spouse": "Abigail Hayward",
-    "status": "Confirmed",
-    "note": "Resided in Beverly, Massachusetts."
-  },
-  {
-    "id": "g12_hannah_dodge_green",
-    "name": "Hannah Dodge (Green)",
-    "sex": "F",
-    "birth": "1692",
-    "death": "Unknown",
-    "gen": 12,
-    "parentId": "g11_edward_salem",
-    "spouse": "Samuel Green",
-    "status": "Confirmed",
-    "note": "Daughter of Edward Dodge & Mary Haskell."
-  },
-  {
-    "id": "g12_mark_dodge_bev",
-    "name": "Mark Dodge",
-    "sex": "M",
-    "birth": "1694",
-    "death": "Unknown",
-    "gen": 12,
-    "parentId": "g11_edward_salem",
-    "spouse": "Sarah Dodge / Elizabeth Woodbury",
-    "status": "Confirmed",
-    "note": "Resided in Beverly, Massachusetts."
+    id: "g9_mary_dodge_bathurst",
+    name: "Mary Dodge of Wrotham",
+    sex: "F",
+    gen: 9,
+    birth: "",
+    death: "",
+    spouse: "John Bathurst; Francis Champneys",
+    status: "Confirmed",
+    parentId: "g8_edward_dodge",
+    note: "Only recorded child and sole heiress of Edward Dodge of Wrotham. Married (1) John Bathurst of Horsmonden, Kent, and (2) Francis Champneys of Wrotham (no issue by second marriage)."
   }
 ]);

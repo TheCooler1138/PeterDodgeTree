@@ -1,50 +1,53 @@
-registerFamilyUnit("john_dodge_of_rotham.js", [
+// people/john_dodge_of_rotham.js
+// Family unit for John Dodge of Rotham (Wrotham, Kent) and his children
+
+window.registerFamilyUnit("john_dodge_of_rotham.js", [
   {
-    "id": "g6_john_dodge_rotham",
-    "name": "John Dodge of Rotham",
-    "sex": "M",
-    "birth": "c. 1475",
-    "death": "aft. 1545",
-    "gen": 6,
-    "parentId": "g5_john_dodge_stockport",
-    "spouse": "Unknown",
-    "status": "Proposed",
-    "note": "Lived at Rotham (Wrotham), Kent / Somerset; father of Peter, John, and Thomas Dodge."
+    id: "g7_john_dodge_rotham",
+    name: "John Dodge of Rotham",
+    sex: "M",
+    gen: 7,
+    birth: "c. 1475",
+    death: "",
+    spouse: "Elizabeth Carlton",
+    status: "Confirmed",
+    parentId: "g6_richard_dodge_rotham",
+    note: "Son of Richard Dodge of Rotham (Wrotham, Kent). Received the 1546/1547 confirmation of arms. Married Elizabeth, daughter of John Carlton of Epping."
   },
   {
-    "id": "g7_peter_dodge_rotham",
-    "name": "Peter Dodge of Rotham",
-    "sex": "M",
-    "birth": "c. 1505",
-    "death": "Unknown",
-    "gen": 7,
-    "parentId": "g6_john_dodge_rotham",
-    "spouse": "Unknown",
-    "status": "Proposed",
-    "note": "Eldest son of John Dodge of Rotham in 16th-century Visitation pedigrees."
+    id: "g8_john_dodge_mannington",
+    name: "John Dodge of Mannington",
+    sex: "M",
+    gen: 8,
+    birth: "c. 1532",
+    death: "",
+    spouse: "Catherine Mannington",
+    status: "Confirmed",
+    parentId: "g7_john_dodge_rotham",
+    note: "Eldest son of John Dodge of Rotham and Elizabeth Carlton. Relocated to Mannington, Norfolk. Married Catherine, daughter of John/Edward Mannington."
   },
   {
-    "id": "g7_john_dodge_rotham_jr",
-    "name": "John Dodge (son of John of Rotham)",
-    "sex": "M",
-    "birth": "c. 1510",
-    "death": "Unknown",
-    "gen": 7,
-    "parentId": "g6_john_dodge_rotham",
-    "spouse": "Unknown",
-    "status": "Proposed",
-    "note": "Second son of John Dodge of Rotham."
+    id: "g8_edward_dodge",
+    name: "Edward Dodge",
+    sex: "M",
+    gen: 8,
+    birth: "",
+    death: "",
+    spouse: "Margery Bathurst",
+    status: "Confirmed",
+    parentId: "g7_john_dodge_rotham",
+    note: "Second son of John Dodge of Rotham and Elizabeth Carlton. Married Margery, daughter of Edward Bathurst of Kent."
   },
   {
-    "id": "g7_thomas_dodge_somerset",
-    "name": "Thomas Dodge of Somerset",
-    "sex": "M",
-    "birth": "c. 1515",
-    "death": "Unknown",
-    "gen": 7,
-    "parentId": "g6_john_dodge_rotham",
-    "spouse": "Unknown",
-    "status": "Proposed",
-    "note": "Third son of John Dodge of Rotham; settled in Somerset, England."
+    id: "g8_margaret_dodge_leightor",
+    name: "Margaret Dodge",
+    sex: "F",
+    gen: 8,
+    birth: "",
+    death: "",
+    spouse: "John Leightor",
+    status: "Confirmed",
+    parentId: "g7_john_dodge_rotham",
+    note: "Daughter of John Dodge of Rotham and Elizabeth Carlton. Married John Leightor of Shropshire."
   }
 ]);
