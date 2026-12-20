@@ -1,0 +1,110 @@
+registerFamilyUnit("samuel_rathbone.js", [
+  {
+    "id": "g3_rath_samuel",
+    "name": "Samuel Rathbone",
+    "sex": "M",
+    "birth": "Aug 3, 1672",
+    "death": "Jan 24, 1757",
+    "gen": 12,
+    "parentId": "g2_margaret",
+    "spouse": "Patience Coggeshall",
+    "status": "Confirmed",
+    "note": "Youngest son of Margaret Dodge & John Rathbone Sr.; married Patience Coggeshall on Nov 3, 1692 on Block Island."
+  },
+  {
+    "id": "g4_rath_samuel_thomas",
+    "name": "Thomas Rathbone",
+    "sex": "M",
+    "birth": "May 3, 1695",
+    "death": "Unknown",
+    "gen": 13,
+    "parentId": "g3_rath_samuel",
+    "spouse": "Unknown",
+    "status": "Confirmed",
+    "note": "Eldest son of Samuel Rathbone & Patience Coggeshall on Block Island."
+  },
+  {
+    "id": "g4_rath_samuel_patience",
+    "name": "Patience Rathbone (Dodge)",
+    "sex": "F",
+    "birth": "Aug 21, 1697",
+    "death": "Unknown",
+    "gen": 13,
+    "parentId": "g3_rath_samuel",
+    "spouse": "John Dodge",
+    "status": "Confirmed",
+    "note": "Born on Block Island, Rhode Island."
+  },
+  {
+    "id": "g4_rath_samuel_mary",
+    "name": "Mary Rathbone (Littlefield)",
+    "sex": "F",
+    "birth": "Sep 11, 1700",
+    "death": "Unknown",
+    "gen": 13,
+    "parentId": "g3_rath_samuel",
+    "spouse": "Nathaniel Littlefield",
+    "status": "Confirmed",
+    "note": "Born on Block Island, Rhode Island."
+  },
+  {
+    "id": "g4_rath_samuel_wait",
+    "name": "Wait Rathbone (Dickens)",
+    "sex": "F",
+    "birth": "Dec 30, 1702",
+    "death": "Unknown",
+    "gen": 13,
+    "parentId": "g3_rath_samuel",
+    "spouse": "Thomas Dickens",
+    "status": "Confirmed",
+    "note": "Born on Block Island, Rhode Island."
+  },
+  {
+    "id": "g4_rath_samuel_jr",
+    "name": "Samuel Rathbone Jr.",
+    "sex": "M",
+    "birth": "Apr 16, 1705",
+    "death": "Jan 24, 1780",
+    "gen": 13,
+    "parentId": "g3_rath_samuel",
+    "spouse": "Elizabeth Dodge",
+    "status": "Confirmed",
+    "note": "Married Elizabeth Dodge on Mar 15, 1732 on Block Island; served as Town Clerk and Warden of New Shoreham."
+  },
+  {
+    "id": "g4_rath_samuel_james",
+    "name": "James Rathbone",
+    "sex": "M",
+    "birth": "Apr 10, 1707",
+    "death": "Unknown",
+    "gen": 13,
+    "parentId": "g3_rath_samuel",
+    "spouse": "Mercy Downing",
+    "status": "Confirmed",
+    "note": "Born on Block Island; settled in Exeter, Rhode Island."
+  },
+  {
+    "id": "g4_rath_samuel_abraham",
+    "name": "Abraham Rathbone",
+    "sex": "M",
+    "birth": "Nov 23, 1709",
+    "death": "Unknown",
+    "gen": 13,
+    "parentId": "g3_rath_samuel",
+    "spouse": "Mary Mosher",
+    "status": "Confirmed",
+    "note": "Born on Block Island; resided in Exeter, Rhode Island."
+  },
+  {
+    "id": "g4_rath_samuel_rebecca",
+    "name": "Rebecca Rathbone (Rider)",
+    "sex": "F",
+    "birth": "Jan 9, 1713",
+    "death": "Unknown",
+    "gen": 13,
+    "parentId": "g3_rath_samuel",
+    "spouse": "John Rider",
+    "status": "Confirmed",
+    "note": "Youngest daughter of Samuel Rathbone & Patience Coggeshall on Block Island."
+  }
+]);

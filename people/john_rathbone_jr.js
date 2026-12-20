@@ -1,0 +1,122 @@
+registerFamilyUnit("john_rathbone_jr.js", [
+  {
+    "id": "g3_rath_john",
+    "name": "John Rathbone Jr.",
+    "sex": "M",
+    "birth": "c. 1658",
+    "death": "1723",
+    "gen": 12,
+    "parentId": "g2_margaret",
+    "spouse": "Unknown / Ann Dodge",
+    "status": "Confirmed",
+    "note": "Eldest son of John Rathbone & Margaret Dodge (Acres); Deputy to the Rhode Island General Court from New Shoreham (Block Island); married second Ann Dodge (daughter of Tristram Dodge Sr.) in Nov 1686."
+  },
+  {
+    "id": "g13_rath_john_1680",
+    "name": "John Rathbone",
+    "sex": "M",
+    "birth": "1680",
+    "death": "Jun 1680",
+    "gen": 13,
+    "parentId": "g3_rath_john",
+    "spouse": "Unmarried",
+    "status": "Confirmed",
+    "note": "Son of John Rathbone Jr. & his first wife; died in infancy on Block Island."
+  },
+  {
+    "id": "g13_rath_mercy",
+    "name": "Mercy Rathbone (Burch)",
+    "sex": "F",
+    "birth": "Oct 3, 1688",
+    "death": "Unknown",
+    "gen": 13,
+    "parentId": "g3_rath_john",
+    "spouse": "Jonathan Burch",
+    "status": "Confirmed",
+    "note": "Eldest child of John Rathbone Jr. & Ann Dodge; married Jonathan Burch in 1706."
+  },
+  {
+    "id": "g13_rath_jonathan",
+    "name": "Jonathan Rathbone",
+    "sex": "M",
+    "birth": "May 22, 1691",
+    "death": "Apr 1, 1766",
+    "gen": 13,
+    "parentId": "g3_rath_john",
+    "spouse": "Elizabeth",
+    "status": "Confirmed",
+    "note": "Born on Block Island; removed to Colchester, Connecticut; ancestor of the Albany and Otsego County, New York Rathbones."
+  },
+  {
+    "id": "g13_rath_john_iii",
+    "name": "John Rathbone III",
+    "sex": "M",
+    "birth": "Dec 23, 1693",
+    "death": "1752",
+    "gen": 13,
+    "parentId": "g3_rath_john",
+    "spouse": "Patience Fish",
+    "status": "Confirmed",
+    "note": "Inherited the Block Island housing and land from his father in 1723; married Patience Fish on Dec 20, 1720."
+  },
+  {
+    "id": "g13_rath_joshua",
+    "name": "Rev. Joshua Rathbone",
+    "sex": "M",
+    "birth": "Feb 9, 1696",
+    "death": "Jun 6, 1779",
+    "gen": 13,
+    "parentId": "g3_rath_john",
+    "spouse": "Martha Card / Mary Wightman",
+    "status": "Confirmed",
+    "note": "Born on Block Island; later removed to Stonington, Connecticut."
+  },
+  {
+    "id": "g13_rath_benjamin",
+    "name": "Benjamin Rathbone",
+    "sex": "M",
+    "birth": "Feb 11, 1701",
+    "death": "Unknown",
+    "gen": 13,
+    "parentId": "g3_rath_john",
+    "spouse": "Hannah Carpenter",
+    "status": "Confirmed",
+    "note": "Born on Block Island, Rhode Island."
+  },
+  {
+    "id": "g13_rath_anna",
+    "name": "Anna Rathbone (Dodge)",
+    "sex": "F",
+    "birth": "Aug 9, 1703",
+    "death": "May 9, 1787",
+    "gen": 13,
+    "parentId": "g3_rath_john",
+    "spouse": "William Dodge",
+    "status": "Confirmed",
+    "note": "Born in New Shoreham, Rhode Island; married William Dodge on Jun 20, 1728."
+  },
+  {
+    "id": "g13_rath_nathaniel",
+    "name": "Nathaniel Rathbone",
+    "sex": "M",
+    "birth": "Feb 6, 1708",
+    "death": "Unknown",
+    "gen": 13,
+    "parentId": "g3_rath_john",
+    "spouse": "Ann Peck",
+    "status": "Confirmed",
+    "note": "Born on Block Island, Rhode Island."
+  },
+  {
+    "id": "g13_rath_thomas",
+    "name": "Thomas Rathbone",
+    "sex": "M",
+    "birth": "Mar 2, 1709",
+    "death": "Unknown",
+    "gen": 13,
+    "parentId": "g3_rath_john",
+    "spouse": "Charity Perkins",
+    "status": "Confirmed",
+    "note": "Youngest son of John Rathbone Jr. & Ann Dodge; born on Block Island."
+  }
+]);
