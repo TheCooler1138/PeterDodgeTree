@@ -1,0 +1,48 @@
+name: Fetch Portraits
+
+on:
+  workflow_dispatch:
+    inputs:
+      overwrite:
+        description: "Re-search people who already have a photo? (true/false)"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-portraits:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run portrait fetcher
+        run: |
+          if [ "${{ inputs.overwrite }}" = "true" ]; then
+            python3 fetch_portraits.py --overwrite
+          else
+            python3 fetch_portraits.py
+          fi
+
+      - name: Commit and push updated images and people files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@github.com"
+          git add images/ people/ photo_matches_report.txt
+          if git diff --staged --quiet; then
+            echo "No new portraits found to commit."
+          else
+            git commit -m "Auto-fetch portraits via GitHub Actions"
+            git push
+          fi
